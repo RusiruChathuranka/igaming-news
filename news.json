@@ -1,69 +1,525 @@
 {
-  "updated": "2026-12-01T18:36:54.700964+00:00",
+  "updated": "2026-12-02T15:25:59.269378+00:00",
   "items": [
     {
-      "title": "Red Rock Stock Stability Coming as Casino Enhancements Pay Off",
+      "title": "Danish Ex-Soccer Ace, Assistant Coach Banned Over Illegal Gambling Ambassadorship",
+      "link": "https://www.gamblingnews.com/news/danish-ex-soccer-ace-assistant-coach-banned-over-illegal-gambling-ambassadorship/",
+      "summary": "Former Chelsea football player Michael Essien, who is currently assistant coach of FC Nordsjælland in Denmark, has been banned for five matches as he appeared as an ambassador for Rikvip, an illegal betting and casino se…",
+      "source": "Gambling News",
+      "date": "2026-12-02T15:16:14+00:00",
+      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/04/denmark-flag-Copenhagen-news.jpg"
+    },
+    {
+      "title": "Iliana Pineda, Wplay: “La madurez de un mercado depende de su capacidad para ofrecer reglas claras, coherentes y predecibles”",
+      "link": "https://sbcnoticias.com/wplay-iliana-pineda-colombia-entrevista/",
+      "summary": "El mercado colombiano del juego online atraviesa un período de cambios regulatorios y tributarios que impactan tanto en la estructura financiera de los operadores como en sus decisiones comerciales y [&#8230;]",
+      "source": "SBC Noticias",
+      "date": "2026-12-02T14:14:22+00:00",
+      "image": ""
+    },
+    {
+      "title": "Brasil establece normas para que las plataformas digitales combatan las apuestas online",
+      "link": "https://sbcnoticias.com/plataformas-digitales-brasil-apuestas/",
+      "summary": "La noche del lunes 30, el Ministerio de Justicia y Seguridad Pública (MJSP) de Brasil publicó las normas para fiscalizar y responsabilizar a las plataformas digitales en la lucha contra [&#8230;]",
+      "source": "SBC Noticias",
+      "date": "2026-12-02T14:12:43+00:00",
+      "image": ""
+    },
+    {
+      "title": "Ryder Cup makes UK&I betting sponsorship debut with BOYLE Sports",
+      "link": "https://sbcnews.co.uk/sportsbook/2026/12/02/boyle-sports-ryder-cup/",
+      "summary": "BOYLE Sports has signalled a statement of intent with the latest addition to its marketing portfolio, becoming the first-ever official betting operator of the Ryder Cup in the UK and Ireland. The Ireland-headquartered op…",
+      "source": "SBC News",
+      "date": "2026-12-02T14:00:49+00:00",
+      "image": ""
+    },
+    {
+      "title": "BOYLE Sports becomes the Ryder Cup’s first UK and Ireland betting operator",
+      "link": "https://europeangaming.eu/portal/latest-news/2026/12/02/219213/boyle-sports-ryder-cup-official-betting-operator/",
+      "summary": "The Irish bookmaker adds golf's biggest team event to its sponsorship list as the contest returns to Ireland for its centenary edition. The post BOYLE Sports becomes the Ryder Cup&#8217;s first UK and Ireland betting ope…",
+      "source": "European Gaming",
+      "date": "2026-12-02T13:48:29+00:00",
+      "image": "https://media.europeangaming.eu/uploads/2026/12/boylesports-ryder-cup-golf-green.webp"
+    },
+    {
+      "title": "El IJAN logró una certificación de seguridad que tienen solo 38 loterías en el mundo",
+      "link": "https://sbcnoticias.com/ijan-logro-certificacion-solo-38-loterias/",
+      "summary": "El Instituto de Juegos de Azar del Neuquén (IJAN) acaba de marcar un hito al completar su migración a la nueva versión de la norma WLA-SCS:2024. Este paso posiciona a [&#8230;]",
+      "source": "SBC Noticias",
+      "date": "2026-12-02T13:46:44+00:00",
+      "image": ""
+    },
+    {
+      "title": "Lotería de Corrientes analizó la nueva Ley de Regulación y advirtió sobre el avance de las apuestas ilegales",
+      "link": "https://sbcnoticias.com/loteria-corrientes-analizo-ley-regulacion-juego/",
+      "summary": "El pasado 26 de noviembre, el Senado de Argentina aprobó la Ley de Prevención de la Ludopatía y Regulación de los Juegos de Azar y Apuestas en Línea, la cual [&#8230;]",
+      "source": "SBC Noticias",
+      "date": "2026-12-02T13:41:45+00:00",
+      "image": ""
+    },
+    {
+      "title": "El Casino de Mar del Plata habilita el pago con billeteras virtuales",
+      "link": "https://sbcnoticias.com/el-casino-central-mar-plata-habilitalpago-digital/",
+      "summary": "El Casino Central de Mar del Plata, en Argentina, comenzará a aceptar pagos mediante billeteras virtuales para la compra de fichas y créditos, siendo así el primero que implemente esta [&#8230;]",
+      "source": "SBC Noticias",
+      "date": "2026-12-02T13:40:39+00:00",
+      "image": ""
+    },
+    {
+      "title": "Los casinos de San Juan registran una caída del 40 por ciento en la recaudación",
+      "link": "https://sbcnoticias.com/casinos-registran-caida-40-por-ciento-recaudacion/",
+      "summary": "Manuel Jimenes, secretario general de la Asociación Sanjuanina de Empleados de Casinos (ASEC), aseguró que, en San Juan, la concurrencia a las salas de juego y la recaudación cayeron un [&#8230;]",
+      "source": "SBC Noticias",
+      "date": "2026-12-02T13:37:22+00:00",
+      "image": ""
+    },
+    {
+      "title": "Juego Responsable: Misiones celebra la sanción de la nueva ley",
+      "link": "https://sbcnoticias.com/juego-responsable-misiones-celebra-nueva-ley/",
+      "summary": "Isabel Zilvetti, coordinadora del programa de Juego Responsable del Instituto Provincial de Loterías y Casinos (IPLyC) de Misiones, destacó la importancia de la reciente sanción de la Ley de Prevención [&#8230;]",
+      "source": "SBC Noticias",
+      "date": "2026-12-02T13:33:32+00:00",
+      "image": ""
+    },
+    {
+      "title": "Vietnam scraps financial assessments but hikes entry fee for locals",
+      "link": "https://igamingexpert.com/regions/asia/vietnam-scraps-financial-assessments/",
+      "summary": "Locals in Vietnam will no longer be subject to financial capability assessments when entering casinos. However, the 24-hour casino admission fee for citizens will rise by 150% from 15 January to Vietnamese Dong (VND) 2.5…",
+      "source": "iGaming Expert",
+      "date": "2026-12-02T13:30:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Pun Keng Sang takes over as acting director of Macau casino regulator DICJ",
+      "link": "https://agbrief.com/news/macau/02/12/2026/pun-keng-sang-takes-over-as-acting-director-of-macau-casino-regulator-dicj/",
+      "summary": "Macau&#8217;s Gaming Inspection and Coordination Bureau (DICJ) has a new acting head. Pun Keng Sang now runs the casino regulator, according to a dispatch in the Official Gazette&#8230; The post Pun Keng Sang takes over…",
+      "source": "Asia Gaming Brief",
+      "date": "2026-12-02T13:23:36+00:00",
+      "image": "https://agbrief.com/wp-content/uploads/2026/12/agbrief-official-signing-documents-macau-dicj-acting-director-1024x678.jpg"
+    },
+    {
+      "title": "Safer Gambling Week Generates 472M Social Media Impressions",
+      "link": "https://www.gamblingnews.com/news/safer-gambling-week-generates-472m-social-media-impressions/",
+      "summary": "The Betting Gambling Council (BGC), Bacta and the Bingo Association have hailed the latest edition of Safer Gambling Week as a major success, citing the strong support the campaign has enjoyed from lawmakers, industry st…",
+      "source": "Gambling News",
+      "date": "2026-12-02T13:02:21+00:00",
+      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/03/social-media-icons.jpeg"
+    },
+    {
+      "title": "GamCare appoints healthcare veteran to help with gambling research",
+      "link": "https://sbcnews.co.uk/social-responsibility/2026/12/02/gamcare-brian-rock/",
+      "summary": "UK gambling harm charity GamCare has appointed Brian Rock as its new Clinical Director to oversee the organisation&#8217;s levy-funded player protection projects. Rock joins from being a Clinical Director at NHS-commissi…",
+      "source": "SBC News",
+      "date": "2026-12-02T13:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Evoke takeover set for 1 January as Bally’s Intralot clears regulatory approvals",
+      "link": "https://europeangaming.eu/portal/latest-news/2026/12/02/219193/evoke-ballys-intralot-takeover-1-january/",
+      "summary": "The William Hill and 888 owner is weeks from leaving the London market, with a court hearing in Gibraltar the main step left before the deal takes effect. The post Evoke takeover set for 1 January as Bally&#8217;s Intral…",
+      "source": "European Gaming",
+      "date": "2026-12-02T12:44:11+00:00",
+      "image": "https://media.europeangaming.eu/uploads/2026/12/gibraltar-evoke-ballys-intralot.webp"
+    },
+    {
+      "title": "Brazil’s Illegal Gambling Market Continues to Surge, Nears $4B",
+      "link": "https://www.gamblingnews.com/news/brazils-illegal-gambling-market-continues-to-surge-nears-4b/",
+      "summary": "Things are not going according to plan in Brazil, after President Luiz Inácio Lula da Silva first regulated, then criticized, and then pulled the plug on regulated gambling in the country, spurring an exodus of internati…",
+      "source": "Gambling News",
+      "date": "2026-12-02T12:27:43+00:00",
+      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/11/soccer-brazil-news.jpg"
+    },
+    {
+      "title": "UK Gambling Commission Targets £40M in Black Market Funds",
+      "link": "https://www.casino.org/news/uk-gambling-commission-targets-40m-of-criminal-funds-in-black-market-crackdown/",
+      "summary": "The UKGC's Helen Rhodes updated the industry on the regulator's priorities for 2027. (Image: UKGC) The post UK Gambling Commission Targets £40M in Black Market Funds appeared first on Casino.org.",
+      "source": "Casino.org",
+      "date": "2026-12-02T12:20:00+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/UKGC-1-1.png"
+    },
+    {
+      "title": "Relax Gaming: how streamers are influencing the entire life cycle of big game releases",
+      "link": "https://igamingexpert.com/features/relax-gaming-streamers-igaming/",
+      "summary": "Relax Gaming is setting itself apart in the industry by putting streamer expertise and direct community feedback at the heart of both its game development and promotional strategies. To examine how this dual approach tra…",
+      "source": "iGaming Expert",
+      "date": "2026-12-02T12:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "BGaming Launches Latest Casual Game, Wheel of Gods",
+      "link": "https://www.gamblingnews.com/news/bgaming-launches-latest-casual-game-wheel-of-gods/",
+      "summary": "Spin the wheel and behold the battle of the gods as BGaming&#8217;s latest Casual release puts players in the roles of witnesses in a celestial clash between Greek mythology deities.&#160; Wheel of Gods, released on Dece…",
+      "source": "Gambling News",
+      "date": "2026-12-02T11:58:00+00:00",
+      "image": "https://www.gamblingnews.com/wp-content/uploads/2026/12/wheel-of-gods-bgaming.jpeg"
+    },
+    {
+      "title": "Kendoo takes its slot portfolio and a two-day tournament to ICE Barcelona 2027",
+      "link": "https://europeangaming.eu/portal/press-release/2026/12/02/219186/kendoo-ice-barcelona-2027/",
+      "summary": "The Isle of Man slot studio heads into the first big trade show of Europe's 2027 calendar after a year of new operator and aggregator deals. The post Kendoo takes its slot portfolio and a two-day tournament to ICE Barcel…",
+      "source": "European Gaming",
+      "date": "2026-12-02T11:35:37+00:00",
+      "image": "https://media.europeangaming.eu/uploads/2026/12/kendoo-slots-ice-stand.webp"
+    },
+    {
+      "title": "ATG applauds V75 pool return for Swedish horseracing",
+      "link": "https://sbcnews.co.uk/retail/2026/12/02/atg-sweden-v75-pool/",
+      "summary": "AB Trav och Galopp (ATG) has welcomed the return of its flagship V75 pool after the seven-race format generated nearly SEK 112m (£8m) in stakes and drew 3,204 spectators to its comeback meeting at Stockholm’s Solvalla ra…",
+      "source": "SBC News",
+      "date": "2026-12-02T11:30:42+00:00",
+      "image": ""
+    },
+    {
+      "title": "Colombian Lottery Investigated After Three Numbers Vanish From Draws",
+      "link": "https://www.casino.org/news/colombian-lottery-under-investigation-after-three-numbers-mysteriously-vanish-from-draws/",
+      "summary": "Colombia’s gambling regulator has launched an investigation into a state-owned lottery after a journalist discovered three digits vanished from hundreds of winning number combinations over two months. Colombian investiga…",
+      "source": "Casino.org",
+      "date": "2026-12-02T11:21:54+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/balls.jpg"
+    },
+    {
+      "title": "Court hearing set for Bally’s Intralot acquisition of evoke",
+      "link": "https://igamingexpert.com/regions/europe/ballys-intralot-evoke-deal-hearing/",
+      "summary": "Progress is being made on Bally’s Intralot&#8216;s acquisition of evoke, as they have announced that all conditions relating to regulatory and antitrust approvals have been satisfied. In addition, Bally’s noted that a co…",
+      "source": "iGaming Expert",
+      "date": "2026-12-02T11:16:30+00:00",
+      "image": ""
+    },
+    {
+      "title": "NBA MVP Odds – Who are the Key Contenders in 2026/27?",
+      "link": "https://www.casino.org/news/nba-mvp-odds/",
+      "summary": "The 81st season of the NBA is now well underway, with the San Antonio Spurs, Philadelphia 76ers, Houston Rockets, and LA Lakers having all impressed so far. The Spurs have gone 17-5 (.773) in the Western Conference, with…",
+      "source": "Casino.org",
+      "date": "2026-12-02T11:12:04+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/04/NBA-prediction-markets.jpg"
+    },
+    {
+      "title": "Data concerns continue to hound Tabcorp’s BetMakers takeover",
+      "link": "https://sbcnews.co.uk/oceania/2026/12/02/tabcorp-betmakers-data-2/",
+      "summary": "Tabcorp’s acquisition of Australian betting technology firm BetMakers Technology Group has hit its first snag. The takeover has been subject to customary review by the Australian Competition and Consumer Commission (ACCC…",
+      "source": "SBC News",
+      "date": "2026-12-02T10:44:34+00:00",
+      "image": ""
+    },
+    {
+      "title": "GC defends FRA consultation delays as it vows to get it right for stakeholders",
+      "link": "https://igamingexpert.com/regions/europe/gc-defends-fra-consultation-delays/",
+      "summary": "The Gambling Commission has promised transparency, at its own pace, in the consultation on the Financial Risk Assessments (FRAs). The UK regulator has faced criticism from parts of the industry and even scrutiny from the…",
+      "source": "iGaming Expert",
+      "date": "2026-12-02T10:30:27+00:00",
+      "image": ""
+    },
+    {
+      "title": "CVC Talks Value Entain’s Eastern Europe Arm at 21% Below June Deal",
+      "link": "https://www.gamblinginsider.com/news/210429/entain-cvc-cee-stake-sale-valuation",
+      "summary": "A price reported by Sky News for the Polish and Croatian business sits below both June&#8217;s EMMA Capital deal and Entain&#8217;s own balance-sheet figure, as an AU$185 million penalty in Australia adds to pressure on…",
+      "source": "Gambling Insider",
+      "date": "2026-12-02T10:16:27+00:00",
+      "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/12/entain-cvc.jpg"
+    },
+    {
+      "title": "Bally’s Intralot sets New Year’s Day as evoke takeover date",
+      "link": "https://sbcnews.co.uk/sportsbook/2026/12/02/evoke-ballys-intralot-deal-date-set/",
+      "summary": "Bally’s Intralot expects to complete its £243.1m takeover of evoke on 1 January 2027. The company revealed this in an update released this morning, which confirmed to investors that all takeover conditions relating to re…",
+      "source": "SBC News",
+      "date": "2026-12-02T10:05:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Yield Sec Founder Launches New Company to Track Gambling Market",
+      "link": "https://www.gamblingnews.com/news/yield-sec-founder-launches-new-company-to-track-gambling-market/",
+      "summary": "Ismail Vali, known as the founder and former chief executive of gambling-monitoring company Yield Sec, has launched a brand new venture aimed at offering more depth into the global online gambling market. “You Can&#8217;…",
+      "source": "Gambling News",
+      "date": "2026-12-02T10:03:16+00:00",
+      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/01/news-hands-holding-sign-yes.jpeg"
+    },
+    {
+      "title": "Ban from The Strip and Probation: No Jail Time for LV Flamingo Thief",
+      "link": "https://www.gamblingnews.com/news/ban-from-the-strip-and-probation-no-jail-time-for-lv-flamingo-thief/",
+      "summary": "The disturbing case of the Canadian tourist who removed a flamingo from its enclosure at the Flamingo Las Vegas casino resort has reached a rather disappointing conclusion, at least from the perspective of animal lovers.…",
+      "source": "Gambling News",
+      "date": "2026-12-02T10:00:23+00:00",
+      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/11/no-entry-sign-prohibition-ban-news.jpg"
+    },
+    {
+      "title": "‘The best commercial action isn’t automatically the best customer action’ – personalisation in the current climate",
+      "link": "https://sbcnews.co.uk/features/2026/12/02/the-best-commercial-action-isnt-automatically-the-best-customer-action-personalisation-in-the-current-climate/",
+      "summary": "As player expectations surge to unprecedented highs amid an ever rising tide of competition, the importance of immediacy and relevancy to retain interest is critical. However, this is by no means an easy feat. Wave after…",
+      "source": "SBC News",
+      "date": "2026-12-02T10:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Colombia names interim Coljuegos president as VAT threat returns for gambling licences",
+      "link": "https://igamingexpert.com/regions/latin-america/colombia-coljuegos/",
+      "summary": "Colombia has appointed a close ally of new President Abelardo de la Espriella’s government to lead igambling regulator Coljuegos on an interim basis. The appointment comes as the new government seeks to impose a 19% VAT…",
+      "source": "iGaming Expert",
+      "date": "2026-12-02T09:52:39+00:00",
+      "image": ""
+    },
+    {
+      "title": "Gambling Commission sets record straight on Financial Risk Assessments",
+      "link": "https://sbcnews.co.uk/europe/uk/2026/12/02/fras-uk-gambling/",
+      "summary": "Helen Rhodes, Director of Major Policy Projects and Evaluation of the Gambling Commission, has provided a much needed clarity on the nature of Financial Risk Assessments (FRAs) and the current timeline of their implement…",
+      "source": "SBC News",
+      "date": "2026-12-02T09:45:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Aristocrat Donates $7M to Las Vegas Children’s Hospital",
+      "link": "https://www.gamblingnews.com/news/aristocrat-donates-7m-to-las-vegas-childrens-hospital/",
+      "summary": "Gaming supplier Aristocrat Leisure Limited has pledged $7 million for a new children’s hospital in Las Vegas, Nevada.&#160; Aristocrat Expands its Nevada Community Support With $7M Hospital Donation The contribution will…",
+      "source": "Gambling News",
+      "date": "2026-12-02T09:09:16+00:00",
+      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/12/aristocrat-logo.jpeg"
+    },
+    {
+      "title": "Flutter commits £500,000 to Tech Wings grants for community tech projects",
+      "link": "https://europeangaming.eu/portal/latest-news/2026/12/02/219151/flutter-tech-wings-grants-globalgiving/",
+      "summary": "Flutter is putting part of its community budget into local technology training, alongside the sport projects it backed in September and November. The post Flutter commits £500,000 to Tech Wings grants for community tech…",
+      "source": "European Gaming",
+      "date": "2026-12-02T09:00:21+00:00",
+      "image": "https://media.europeangaming.eu/uploads/2026/12/flutter-tech-wings-grants.webp"
+    },
+    {
+      "title": "Sports Betting Outpaces Traditional Investing Among Gen Z",
+      "link": "https://www.gamblingnews.com/news/sports-betting-outpaces-traditional-investing-among-gen-z/",
+      "summary": "A new Harris Poll survey shows that more and more young American adults are choosing sports betting over traditional investments. The findings suggest that Gen Z participates in sports wagering more regularly than they i…",
+      "source": "Gambling News",
+      "date": "2026-12-02T08:43:13+00:00",
+      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/08/sports-betting-money-news.jpg"
+    },
+    {
+      "title": "CT Interactive reflects on BEGE in Sofia, Bulgaria",
+      "link": "https://www.intergameonline.com/igaming/news/ct-interactive-bege-2026-recap",
+      "summary": "The igaming supplier took part in the expo as an exhibitor.",
+      "source": "InterGame Online",
+      "date": "2026-12-02T08:30:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "SBC combines North America focus with reshaped summit",
+      "link": "https://www.intergameonline.com/igaming/news/sbc-summit-north-america-reshaped-event",
+      "summary": "SBC Summit North America to take place in Toronto, Ontario, Canada, in June.",
+      "source": "InterGame Online",
+      "date": "2026-12-02T08:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "The Mill Adventure readies three licensed brands for Finland’s July 2027 opening",
+      "link": "https://europeangaming.eu/portal/press-release/2026/12/02/219146/mill-adventure-finland-three-brands/",
+      "summary": "The platform provider will go live in Finland from the first day of licensed competition, with partners already through the licensing process. The post The Mill Adventure readies three licensed brands for Finland&#8217;s…",
+      "source": "European Gaming",
+      "date": "2026-12-02T07:03:01+00:00",
+      "image": "https://media.europeangaming.eu/uploads/2026/12/mill-adventure-helsinki-finland-launch.webp"
+    },
+    {
+      "title": "PickLabz Launches AI Sports Picking Service With $636,290 in Historical Model Profit Since 2020",
+      "link": "https://www.gamblingnews.com/news/picklabz-launches-ai-sports-picking-service-with-636290-in-historical-model-profit-since-2020/",
+      "summary": "PickLabz has launched an artificial intelligence (AI) sports picking service at picklabz.com. The service publishes daily picks for NFL, NBA and NHL games from a statistical model. According to the company, the model&#82…",
+      "source": "Gambling News",
+      "date": "2026-12-02T06:49:28+00:00",
+      "image": "https://www.gamblingnews.com/wp-content/uploads/2026/12/picklabz-prediction-markets.jpeg"
+    },
+    {
+      "title": "Top five iGaming leadership moves: Kaizen, Banijay, Spotlight, Veikkaus and Entain",
+      "link": "https://europeangaming.eu/portal/latest-news/2026/12/02/219137/igaming-people-moves-kaizen-banijay-entain/",
+      "summary": "Insiders got three of the four leadership roles announced between 27 November and 1 December, while Veikkaus went outside for the executive who will launch Viabet. The post Top five iGaming leadership moves: Kaizen, Bani…",
+      "source": "European Gaming",
+      "date": "2026-12-02T06:32:56+00:00",
+      "image": "https://media.europeangaming.eu/uploads/2026/12/empty-boardroom-executive-appointments.webp"
+    },
+    {
+      "title": "Tabcorp’s proposed BetMakers acquisition faces in-depth ACCC review amid competition concerns",
+      "link": "https://asgam.com/2026/12/02/tabcorps-proposed-betmakers-acquisition-faces-in-depth-accc-review-amid-competition-concerns/",
+      "summary": "A proposed acquisition by Australian racing and wagering giant Tabcorp Holdings Limited of fellow ASX-listed gaming technology firm BetMakers Technology [&#8230;]",
+      "source": "Inside Asian Gaming",
+      "date": "2026-12-02T05:39:07+00:00",
+      "image": "https://asgam.com/wp-content/uploads/2019/09/2018080801-1140x767-150x150.jpg"
+    },
+    {
+      "title": "GG.BET launches winter campaign with six sports and slots tournaments",
+      "link": "https://europeangaming.eu/portal/press-release/2026/12/02/219133/ggbet-winter-campaign-tournaments/",
+      "summary": "GG.BET has built its festive promotion around leaderboard contests for both betting and casino customers, with daily and weekly rewards on the side. The post GG.BET launches winter campaign with six sports and slots tour…",
+      "source": "European Gaming",
+      "date": "2026-12-02T05:25:21+00:00",
+      "image": "https://media.europeangaming.eu/uploads/2026/12/ggbet-christmas-jackpot-tournaments.webp"
+    },
+    {
+      "title": "Pun Keng Sang named Acting Director of Macau’s gaming regulator",
+      "link": "https://asgam.com/2026/12/02/pun-keng-sang-named-acting-director-of-macaus-gaming-regulator/",
+      "summary": "Pun Keng Sang, the former Deputy Director of the Government Headquarters Affairs Bureau, has been promoted to Acting Director of [&#8230;]",
+      "source": "Inside Asian Gaming",
+      "date": "2026-12-02T03:49:41+00:00",
+      "image": "https://asgam.com/wp-content/uploads/2026/12/Pun-Keng-Sang--300x300.jpg"
+    },
+    {
+      "title": "Kaizen Gaming Appoints Aris Dimarakis as CEO, George Daskalakis to Become Chair",
+      "link": "https://www.gamblingnews.com/news/kaizen-gaming-appoints-aris-dimarakis-as-ceo-george-daskalakis-to-become-chair/",
+      "summary": "GameTech leader Kaizen Gaming has announced a major leadership change, appointing a new CEO due to the upcoming exit of George Daskalakis. Daskalakis is set to be succeeded by Aris Dimarakis in the first quarter of 2027.…",
+      "source": "Gambling News",
+      "date": "2026-12-02T01:03:18+00:00",
+      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/02/change-hire-appoint-innovate-news.jpg"
+    },
+    {
+      "title": "Forget the Stock Market: Gen Z Is Betting on Sports to Build Wealth",
+      "link": "https://www.casino.org/news/gen-z-rolling-the-dice-on-sports-betting-over-investing/",
+      "summary": "Gen Z is increasingly choosing sportsbooks over the stock market, a shift that threatens to derail their long-term financial futures. A new Harris Poll conducted on behalf of social investing platform dub indicates that…",
+      "source": "Casino.org",
+      "date": "2026-12-02T00:48:28+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2024/05/via-GettyImages-gamb.jpg"
+    },
+    {
+      "title": "Macau five-star hotel rates edge up 0.4% in October after four months of declines",
+      "link": "https://agbrief.com/news/macau/02/12/2026/macau-five-star-hotel-rates-edge-up-0-4-in-october-after-four-months-of-declines/",
+      "summary": "The average nightly rate at Macau&#8217;s five-star hotels rose 0.4% year on year in October to MOP1,553.4 (US$192.5), ending four straight months of annual declines, while four-star and&#8230; The post Macau five-star h…",
+      "source": "Asia Gaming Brief",
+      "date": "2026-12-02T00:45:00+00:00",
+      "image": "https://agbrief.com/wp-content/uploads/2026/11/agbrief-hotel-room-white-linens-macau-five-star-room-rates-1024x683.jpg"
+    },
+    {
+      "title": "Las Vegas gaming revenue surges as tourism, air traffic lag again in October",
+      "link": "https://igamingbusiness.com/finance/las-vegas-october-data/",
+      "summary": "An exceptional month for baccarat performance carried October results in Las Vegas.",
+      "source": "iGaming Business",
+      "date": "2026-12-01T23:19:18+00:00",
+      "image": "https://igamingbusiness.com/img-srv/7R_V2BTUoNoPTDQkRBODT4ukbkgL1VbqzJmVL0WuDNA/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-279178/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMC8wOC9sYXMtdmVnYXMtMTE1NjA5NV8xMjgwLmpwZw.webp"
+    },
+    {
+      "title": "Interactive Brokers Expands Prediction Market Push With New Cboe Event Contracts",
+      "link": "https://www.casino.org/news/interactive-brokers-adds-cboe-kpi-event-contracts/",
+      "summary": "Interactive Brokers clients can now trade new key performance indicator event contracts from Cboe Global Markets, expanding the brokerage&#8217;s push into prediction market-style derivatives. In October, the Securities…",
+      "source": "Casino.org",
+      "date": "2026-12-01T22:54:54+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/01/IBKR.png"
+    },
+    {
+      "title": "Jeju Dream Tower suffers rare decline with casino revenue down 26% to US$28.5 million in November",
+      "link": "https://asgam.com/2026/12/02/jeju-dream-tower-suffers-rare-decline-with-casino-revenue-down-26-to-us28-5-million-in-november/",
+      "summary": "Having generated record visitation and revenues over the past two years, Korea’s Lotte Tour Development – operator of Jeju Dream [&#8230;]",
+      "source": "Inside Asian Gaming",
+      "date": "2026-12-01T22:27:14+00:00",
+      "image": "https://asgam.com/wp-content/uploads/2026/09/shutterstock_2434488763-copy-300x300.webp"
+    },
+    {
+      "title": "VEGAS DINING NEWS: ‘Esquire’ Names Two Strip Spots Among 2026’s Best, Valencian Gold to Return",
+      "link": "https://www.casino.org/news/vegas-dining-news-esquire-finally-discovers-strip-valencian-gold-to-return/",
+      "summary": "After years of largely overlooking Las Vegas dining, Esquire spotlighted two Strip newcomers on its 2026 Best New Restaurants list. Esquire couldn’t sing the praises of Maroon, chef Kwame Onwuachi&#8217;s Caribbean steak…",
+      "source": "Casino.org",
+      "date": "2026-12-01T22:00:51+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/kwame.jpg"
+    },
+    {
+      "title": "Aristocrat Pledges $7M to Las Vegas’ First Children’s Hospital",
+      "link": "https://www.casino.org/news/aristocrat-pledges-7m-to-las-vegas-first-childrens-hospital/",
+      "summary": "Aristocrat Leisure has donated $7 million to help build the Intermountain Health Felicia and Ben Horowitz Children&#8217;s Hospital in Las Vegas. While Aristocrat is headquartered in Sydney, Australia, the company&#8217;…",
+      "source": "Casino.org",
+      "date": "2026-12-01T21:57:00+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/1920_20241022-nvchildrenshealth-33.jpg"
+    },
+    {
+      "title": "New regs raising Vietnam casino entry fees for locals while easing financial assessment requirements to take effect from 15 January 2027",
+      "link": "https://asgam.com/2026/12/02/new-regs-raising-vietnam-casino-entry-fees-for-locals-while-easing-financial-assessment-requirements-to-take-effect-from-15-january-2027/",
+      "summary": "New regulations that will significantly increase the entry fee for local players to enter selected Vietnam casinos while simplifying financial [&#8230;]",
+      "source": "Inside Asian Gaming",
+      "date": "2026-12-01T21:26:27+00:00",
+      "image": "https://asgam.com/wp-content/uploads/2025/08/Grand-Ho-Tram-copy-300x300.webp"
+    },
+    {
+      "title": "Ontario Regulator Issues Player Protection Warning After Betano, Bally Bet Lawsuits",
+      "link": "https://www.casino.org/news/canadian-gaming-gambler-lawsuit-ontario/",
+      "summary": "The Alcohol and Gaming Commission of Ontario (AGCO) says regulated iGaming operators must identify and intervene with players showing signs of gambling harm, even after voluntary cooling-off periods expire. The clarifica…",
+      "source": "Casino.org",
+      "date": "2026-12-01T21:06:05+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2025/09/Caesars-Sportsbook-Las-Vegas.jpg"
+    },
+    {
+      "title": "Korea Exchange imposes short-selling bans on casino operators Paradise and Lotte Tour after China cross-border gambling announcement triggers sell-off",
+      "link": "https://asgam.com/2026/12/02/korea-exchange-imposes-short-selling-bans-on-casino-operators-paradise-and-lotte-tour-after-china-cross-border-gambling-announcement-triggers-sell-off/",
+      "summary": "The Korea Exchange has imposed one-day short-selling restrictions on Korean casino operators Paradise Co and Lotte Tour Development Co after [&#8230;]",
+      "source": "Inside Asian Gaming",
+      "date": "2026-12-01T21:02:40+00:00",
+      "image": "https://asgam.com/wp-content/uploads/2025/05/Paradise-City-1564450227926-300x300.jpg"
+    },
+    {
+      "title": "No Jail Time for Man Convicted in Brutal Flamingo Attack",
+      "link": "https://www.casino.org/news/no-jail-time-for-convicted-flamingo-torturer/",
+      "summary": "A Canadian tourist convicted of abusing a bird he removed from the wildlife habitat at Flamingo Las Vegas will avoid prison under a sentence handed down Tuesday, Dec. 1, by a Clark County judge. Mitchell Fairbarn, 34, wa…",
+      "source": "Casino.org",
+      "date": "2026-12-01T20:36:13+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/las-vegas-justice-court.jpg"
+    },
+    {
+      "title": "Analysts flag potential Macau VIP liquidity friction from new China gambling regs while mass segments likely to benefit",
+      "link": "https://asgam.com/2026/12/02/analysts-flag-potential-macau-vip-liquidity-friction-from-new-china-gambling-regs-while-mass-segments-likely-to-benefit/",
+      "summary": "The impact of Beijing’s newly released Regulations on the Prevention and Control of Cross-Border Gambling on Macau’s concessionaires is likely to [&#8230;]",
+      "source": "Inside Asian Gaming",
+      "date": "2026-12-01T20:12:00+00:00",
+      "image": "https://asgam.com/wp-content/uploads/2022/03/macau-china-2021-china-and-macau-flags-free-photo-300x300.jpg"
+    },
+    {
+      "title": "Investors Stay on Sidelines for Macau Casino Stocks Despite Favorable Risk-Reward",
+      "link": "https://www.casino.org/news/macau-casino-stocks-keeping-investors-on-the-sidelines/",
+      "summary": "Following a dismal November gross gaming revenue (GGR) update, Macau casino stocks retreated Tuesday, adding to what’s been a somber 2026. The November GGR report out of the world’s largest casino market highlights an 11…",
+      "source": "Casino.org",
+      "date": "2026-12-01T19:51:37+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/10/shutterstock_1767192311.jpg"
+    },
+    {
+      "title": "India’s Delta Corp to sell Deltin JAQK floating casino business amid ongoing GST dispute",
+      "link": "https://asgam.com/2026/12/02/indias-delta-corp-to-sell-deltin-jaqk-floating-casino-business-amid-ongoing-gst-dispute/",
+      "summary": "Indian gaming operator Delta Corp is planning to sell its MV Casino Royale (MCR) offshore casino – also known as [&#8230;]",
+      "source": "Inside Asian Gaming",
+      "date": "2026-12-01T19:36:31+00:00",
+      "image": "https://asgam.com/wp-content/uploads/2026/12/The-Deltin-JAQK--300x300.jpg"
+    },
+    {
+      "title": "Fanatics Sportsbook Readies Arkansas Launch With Saracen Casino",
+      "link": "https://www.casino.org/news/fanatics-sportsbook-readies-arkansas-launch-with-saracen/",
+      "summary": "Fanatics Sportsbook will soon launch in Arkansas through a partnership with Saracen Casino Resort. On Monday, Nov. 30, the Arkansas Racing Commission (ARC) approved a sports wagering license for FBG Enterprises Opco, doi…",
+      "source": "Casino.org",
+      "date": "2026-12-01T19:32:46+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/HYZwLTlWkAAvnXI.jpg"
+    },
+    {
+      "title": "PointsBet Canada Names Brett Jackman GM as Scott Vanderwel Steps Down",
+      "link": "https://www.casino.org/news/canadian-gaming-pointsbet-canada-new-general-manager/",
+      "summary": "PointsBet Canada CEO Scott Vanderwel has stepped down after five years at the helm, and Brett Jackman, the iGaming operator’s senior vice president of finance and operations, has been named general manager. “My time lead…",
+      "source": "Casino.org",
+      "date": "2026-12-01T19:20:29+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/vanderwel-and-jackman.jpg"
+    },
+    {
+      "title": "Red Rock Stock Seen Stabilizing as Casino Enhancements Pay Off",
       "link": "https://www.casino.org/news/red-rock-stock-stability-coming-as-casino-enhancements-pay-off/",
-      "summary": "Shares of Red Rock Resorts (NASDAQ: RRR) are off nearly 28% year-to-date with construction disruption at some of the operator’s marquee Las Vegas locals casinos widely viewed as the culprit behind the stock’s weakness, b…",
+      "summary": "Shares of Red Rock Resorts (Nasdaq: RRR) are off nearly 28% year to date, largely due to construction disruption at some of the operator’s marquee Las Vegas locals casinos. That headwind, however, could ease in 2027. In…",
       "source": "Casino.org",
       "date": "2026-12-01T18:21:28+00:00",
       "image": "https://www.casino.org/news/wp-content/uploads/2023/06/GVR.jpg"
     },
     {
-      "title": "BC.Game Adds Mia Malkova as Global Brand Ambassador",
-      "link": "https://www.gamblingnews.com/news/bc-game-adds-mia-malkova-as-global-brand-ambassador/",
-      "summary": "BC.Game has added a second adult actress to its ambassador team in almost as many weeks with Mia Malkova, real name Melissa Ann Hevner, joining as a global representative for the popular online casino and sportsbook. Mia…",
-      "source": "Gambling News",
-      "date": "2026-12-01T17:34:39+00:00",
-      "image": "https://www.gamblingnews.com/wp-content/uploads/2026/12/bc-game-milka-malkova.jpeg"
-    },
-    {
-      "title": "Macau Losing Streak Hits Six Months as November Revenue Drops 11%",
+      "title": "Macau Casino Losing Streak Reaches Six Months as November Revenue Falls 11%",
       "link": "https://www.casino.org/news/macau-losing-streak-hits-six-months-november-revenue-drops-11/",
-      "summary": "Macau casinos generated 18.77 billion patacas ($2.33 billion) in gross gaming revenue (GGR) in November, down 11% from November 2025 and marking the market&#8217;s sixth consecutive year-over-year decline. Data from Maca…",
+      "summary": "Macau casinos generated 18.77 billion patacas (US$2.31 billion) in gross gaming revenue in November, down 11% from a year earlier and marking the market&#8217;s sixth consecutive monthly year-over-year decline. Data from…",
       "source": "Casino.org",
       "date": "2026-12-01T17:32:55+00:00",
       "image": "https://www.casino.org/news/wp-content/uploads/2026/12/shutterstock_2699873185.jpg"
     },
     {
-      "title": "Pragmatic Play Releases New Guess the Number Live Casino Game",
-      "link": "https://www.gamblingnews.com/news/pragmatic-play-releases-new-guess-the-number-live-casino-game/",
-      "summary": "Pragmatic Play has expanded its portfolio of titles with a brand new title that will seek to help strengthen its live casino game portfolio, drawing on familiar mechanics and distilling the experience in a brand new medi…",
-      "source": "Gambling News",
-      "date": "2026-12-01T17:03:36+00:00",
-      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/03/welcome-onboard.jpeg"
+      "title": "Retention, not acquisition, will decide LatAm’s next phase",
+      "link": "https://igamingbusiness.com/esports/oddin-retention-latam-esports-betting/",
+      "summary": "As the launch window narrows in Latin America’s regulated betting markets, sportsbooks face a tougher task in keeping customers when rival brands are pursuing the same football audience. Juana Bischoff, head of key accou…",
+      "source": "iGaming Business",
+      "date": "2026-12-01T16:43:40+00:00",
+      "image": "https://igamingbusiness.com/img-srv/KjL4olsbiGQY9mmBuwiThcp3xqNUwdawFU2ufPEAZuA/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-876316/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9vZGRpbi0yMDI2LWp1YW5hLTEucG5n.webp"
     },
     {
-      "title": "Insider Share Purchase at MGM Hints at Stakeholder Optimism",
-      "link": "https://www.gamblingnews.com/news/insider-share-purchase-at-mgm-hints-at-stakeholder-optimism/",
-      "summary": "One of MGM Resorts International’s largest shareholders has granted the company a fresh vote of confidence. MGM director and Corvex Management founder Keith Meister has increased his stake in the casino operator by more…",
-      "source": "Gambling News",
-      "date": "2026-12-01T17:00:50+00:00",
-      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/08/mgm-resorts-corporate-website.jpeg"
-    },
-    {
-      "title": "Romanian Gambling Giant Super to Cut Jobs Amid Rising Tax Pressures",
-      "link": "https://www.gamblingnews.com/news/romanian-gambling-giant-super-to-cut-jobs-amid-rising-tax-pressures/",
-      "summary": "In an interview for NEXT.io, Romanian gaming giant Super confirmed it plans to reduce its workforce amid challenging market conditions and headwinds impacting the business. Super Announces Job Cuts The cuts will affect p…",
-      "source": "Gambling News",
-      "date": "2026-12-01T16:58:15+00:00",
-      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/12/layoffs-concept-business-news.jpg"
-    },
-    {
-      "title": "Online Gambler Wins $56.2M on Stake, Loses Most of It in Days",
-      "link": "https://www.gamblingnews.com/news/online-gambler-wins-56-2m-on-stake-loses-most-of-it-in-days/",
-      "summary": "An online player recently won an amazing $56.2 million jackpot on crypto casino platform Stake. The win came on November 20, but, as it turns out, the player has now lost most of their newfound fortune. A Stroke of Luck…",
-      "source": "Gambling News",
-      "date": "2026-12-01T16:22:36+00:00",
-      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/02/news-blurred-slot-machines.jpeg"
-    },
-    {
-      "title": "China Introduces New Stringent Regulations on Cross-Border Gambling",
-      "link": "https://www.gamblingnews.com/news/china-introduces-new-stringent-regulations-on-cross-border-gambling/",
-      "summary": "China has introduced new regulations to prevent offshore gambling and protect its citizens from harm. At the same time, the new regulations prohibit Chinese nationals from participating in cross-border gambling. Cross-Bo…",
-      "source": "Gambling News",
-      "date": "2026-12-01T16:17:46+00:00",
-      "image": "https://www.gamblingnews.com/wp-content/uploads/2026/12/china-on-the-map-news.jpg"
+      "title": "South Africa takes key step in formally regulating online gambling",
+      "link": "https://igamingexpert.com/features/south-africa-online-gaming/",
+      "summary": "Continuing a significant transformation of its gambling framework, South Africa&#8217;s Department of Trade, Industry and Competition (DTIC) has put forward plans for the legalisation of interactive gaming. Further detai…",
+      "source": "iGaming Expert",
+      "date": "2026-12-01T16:28:19+00:00",
+      "image": ""
     },
     {
       "title": "Missouri’s Sports Betting Appropriation Provides No Additional Funding for Schools",
@@ -87,14 +543,6 @@
       "summary": "Technology has been placed at the forefront of Flutter Entertainment&#8216;s corporate social responsibility (CSR) initiatives, though the firm is also continuing to find ways to link these efforts to marketing activity.…",
       "source": "SBC News",
       "date": "2026-12-01T15:45:17+00:00",
-      "image": ""
-    },
-    {
-      "title": "Are we slowly edging towards a new norm for deposit limits in Europe?",
-      "link": "https://igamingexpert.com/regions/europe/new-norm-deposit-limits-europe/",
-      "summary": "Momentum is edging towards a new normal for deposit limits in Europe, as political support for the implementation of cross-operator deposit limits slowly increases.&#160; The often maligned safeguarding method has been i…",
-      "source": "iGaming Expert",
-      "date": "2026-12-01T15:31:26+00:00",
       "image": ""
     },
     {
@@ -146,28 +594,20 @@
       "image": ""
     },
     {
-      "title": "Banijay Gaming Welcomes Betclic Exec Julien Brun as Its New CEO",
-      "link": "https://www.gamblingnews.com/news/banijay-gaming-welcomes-betclic-exec-julien-brun-as-its-new-ceo/",
-      "summary": "Banijay Group confirmed the appointment of a new chief executive officer of the Banijay Gaming division. The one up to the task is Julien Brun, an experienced executive who has previously headed other gaming businesses.…",
-      "source": "Gambling News",
-      "date": "2026-12-01T14:33:46+00:00",
-      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/12/ceo-appoint-hire-business-news.jpg"
-    },
-    {
-      "title": "Cirsa aprueba su fusión con Lottomatica y fija una compensación de 13,20 euros por acción",
-      "link": "https://sbcnoticias.com/cirsa-lottomatica-aprobacion-espana/",
-      "summary": "La fusión entre Cirsa y Lottomatica dio un nuevo paso después de que los accionistas de la compañía española aprobaran el acuerdo que establece su integración en el grupo italiano. [&#8230;]",
-      "source": "SBC Noticias",
-      "date": "2026-12-01T14:32:38+00:00",
-      "image": ""
-    },
-    {
       "title": "GR8_TECH to make five key upgrades ahead of 2027",
       "link": "https://sbcnews.co.uk/technology/2026/12/01/gr8-tech-fresh-upgrades/",
       "summary": "GR8_TECH is making wholesale changes at the back end of the year as it looks to capitalise on opportunities heading into 2027. The Cyprus-based betting and gaming tech firm has revealed five key updates that it is making…",
       "source": "SBC News",
       "date": "2026-12-01T14:27:00+00:00",
       "image": ""
+    },
+    {
+      "title": "iGB-Pentasia Salary Survey 2026 trends: Caution, consolidation and the rise of the specialist",
+      "link": "https://igamingbusiness.com/people/igb-pentasia-salary-survey-2/",
+      "summary": "The Conexus Group's Brooke Petersen sets out the trends that shaped gaming salaries in 2026",
+      "source": "iGaming Business",
+      "date": "2026-12-01T14:20:00+00:00",
+      "image": "https://igamingbusiness.com/img-srv/rPGpyUwqpKWVoODrabGRkkfNaD6rzgvFOrLkdG5dpik/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-865762/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS8xNDI4eDgwNC13ZWJzaXRlLWhlcm8taW1hZ2UtMi5wbmc.webp"
     },
     {
       "title": "Finland sends EU a draft decree capping slot stakes at €20 from July 2027",
@@ -178,92 +618,12 @@
       "image": "https://media.europeangaming.eu/uploads/2026/12/finland-flag-sea-gambling-decree.webp"
     },
     {
-      "title": "Sari Laitakari tasked with leading Finland’s gambling regulator",
-      "link": "https://igamingexpert.com/regions/europe/finland-names-regulator-head/",
-      "summary": "Finland is continuing preparations for the launch of its licensed iGaming market in July next year with the appointment of a lead for its incoming gambling regulator. The Finnish Licensing and Supervision Authority, Lupa…",
-      "source": "iGaming Expert",
-      "date": "2026-12-01T14:14:12+00:00",
-      "image": ""
-    },
-    {
-      "title": "GamCare appoints Brian Rock as Clinical lead",
-      "link": "https://igamingexpert.com/regions/europe/gamcare-appoints-brian-rock-as-clinical-lead/",
-      "summary": "GamCare has appointed consultant clinical psychologist Brian Rock as its new Clinical Director, bringing clinical leadership onto its executive team as the charity develops its support for people experiencing gambling-re…",
-      "source": "iGaming Expert",
-      "date": "2026-12-01T14:13:13+00:00",
-      "image": ""
-    },
-    {
-      "title": "Ex-Taco Bell and Domino’s CFOs join Entain",
-      "link": "https://sbcnews.co.uk/sportsbook/2026/12/01/entain-board-appointments/",
-      "summary": "The former Chief Financial Officers of two of the world’s biggest fast food companies have joined Entain, owner of Ladbrokes Coral in the UK and joint owner of BetMGM in the US. In the latest revamp of its senior board,…",
-      "source": "SBC News",
-      "date": "2026-12-01T14:05:48+00:00",
-      "image": ""
-    },
-    {
-      "title": "GTA 6: Los casinos están presentes, pero las apuestas podrían llegar en el futuro",
-      "link": "https://sbcnoticias.com/gta-6-casinos-presentes-apuestas-futuro/",
-      "summary": "El lanzamiento de Grand Theft Auto VI (GTA 6) ha marcado un nuevo capítulo para una de las franquicias más populares de la industria de los videojuegos. Sin embargo, uno [&#8230;]",
-      "source": "SBC Noticias",
-      "date": "2026-12-01T13:56:04+00:00",
-      "image": ""
-    },
-    {
-      "title": "RCD Mallorca capacita a más de 100 jugadores y entrenadores sobre integridad deportiva",
-      "link": "https://sbcnoticias.com/rcd-mallorca-jugadores-capacitacion/",
-      "summary": "Varios futbolistas y entrenadores de las divisiones formativas del RCD Mallorca participaron en una jornada centrada en “la prevención de conductas que pueden afectar la integridad de las competiciones”.&#160; El [&#8230…",
-      "source": "SBC Noticias",
-      "date": "2026-12-01T13:55:53+00:00",
-      "image": ""
-    },
-    {
-      "title": "Betsson Foundation y ABACO unen fuerzas para apoyar a los afectados por el terremoto en Colombia",
-      "link": "https://sbcnoticias.com/betsson-abaco-unen-fuerzas-apoyar-colombia/",
-      "summary": "Betsson Foundation, la organización sin fines de lucro de Betsson Group, ha unido fuerzas con ABACO (Asociación de Bancos de Alimentos de Colombia) en The Secret Satiety Society, una subasta [&#8230;]",
-      "source": "SBC Noticias",
-      "date": "2026-12-01T13:42:52+00:00",
-      "image": ""
-    },
-    {
-      "title": "El Gobierno de Brasil combate las apuestas ilegales, pero se proyecta que el mercado se cuadruplique",
-      "link": "https://sbcnoticias.com/brasil-mantiene-combate-juego-online-ilegal/",
-      "summary": "El Gobierno de Brasil mantiene la fiscalización y el combate contra el mercado ilegal de apuestas online. Según la Agência Gov, se dieron de baja o se solicitaron bloqueos para [&#8230;]",
-      "source": "SBC Noticias",
-      "date": "2026-12-01T13:41:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Kaizen Gaming prepara una transición en su liderazgo",
-      "link": "https://sbcnoticias.com/kaizen-gaming-prepara-una-transicion-en-su-liderazgo/",
-      "summary": "Kaizen Gaming anunció el nombramiento de Aris Dimarakis como nuevo CEO, con efecto a partir del 1 de febrero de 2027. El directivo es miembro fundador de la empresa. Se [&#8230;]",
-      "source": "SBC Noticias",
-      "date": "2026-12-01T13:37:51+00:00",
-      "image": ""
-    },
-    {
-      "title": "South Africa takes key step in formally regulating online gambling",
-      "link": "https://igamingexpert.com/features/south-africa-online-gaming/",
-      "summary": "Continuing a significant transformation of its gambling framework, South Africa&#8217;s Department of Trade, Industry and Competition (DTIC) has put forward plans for the legalisation of interactive gaming. Further detai…",
-      "source": "iGaming Expert",
-      "date": "2026-12-01T13:28:19+00:00",
-      "image": ""
-    },
-    {
-      "title": "Powerball Jackpot Reaches $76M After Monday Drawing Fails to Produce a Winner",
-      "link": "https://www.gamblingnews.com/news/powerball-jackpot-reaches-76m-after-monday-drawing-fails-to-produce-a-winner/",
-      "summary": "The Powerball jackpot has continued to grow following a jackpotless Monday. Yesterday’s drawing ended up being a quieter one, resulting in no jackpots or Match 5 wins, although a few players did claim six-figure sums. Fo…",
-      "source": "Gambling News",
-      "date": "2026-12-01T13:11:18+00:00",
-      "image": "https://www.gamblingnews.com/wp-content/uploads/2026/10/powerball-lottery-image-2-news.jpg"
-    },
-    {
-      "title": "COO takes top job at Racing Post owner Spotlight Sports",
-      "link": "https://sbcnews.co.uk/marketing/2026/12/01/racing-post-owner-new-ceo/",
-      "summary": "Racing Post owner Spotlight Sports Group has replaced its CEO of four years, announcing that current Chief Operating Officer, Chris Duncan, will succeed Mark Renshaw in the role. Duncan has clearly made a good first impr…",
-      "source": "SBC News",
-      "date": "2026-12-01T12:54:48+00:00",
-      "image": ""
+      "title": "Public affairs chief to leave NCPG following ‘mounting organisational pressures’",
+      "link": "https://igamingbusiness.com/people/public-affairs-chief-to-leave-ncpg-following-mounting-organisational-pressures/",
+      "summary": "Cait Huble's departure comes a week after Michael Sciandra and Pedro Romero joined the NCPG board of directors.",
+      "source": "iGaming Business",
+      "date": "2026-12-01T14:06:45+00:00",
+      "image": "https://igamingbusiness.com/img-srv/WbomLritcUEHRzC9v6yQBeoSeXhNpgjQt3SqZRCrspY/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-227561/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNC93YXNoaW5ndG9uLWRjLWNhcGl0b2wuanBn.webp"
     },
     {
       "title": "The Gambling Wire: New Prediction Market Trading Ban for Federal Officials Proposed as CFTC Nominees Advance",
@@ -272,14 +632,6 @@
       "source": "Gambling Insider",
       "date": "2026-12-01T12:35:15+00:00",
       "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/12/us-capitol-federal-prediction-market-.jpg"
-    },
-    {
-      "title": "Cyprus gambling regulator bids farewell to Director",
-      "link": "https://sbcnews.co.uk/igaming/2026/12/01/cyprus-gambling-regulator/",
-      "summary": "Charis Tsangarides has stepped down as the Executive Director of the Cyprus Gaming and Casino Supervision Authority, effective 1 December 2026. The reason behind the change at the highest level of the authority is that T…",
-      "source": "SBC News",
-      "date": "2026-12-01T12:30:00+00:00",
-      "image": ""
     },
     {
       "title": "Banijay Gaming names Betclic chief Julien Brun CEO as Antoine Jouteau leaves",
@@ -295,79 +647,47 @@
       "summary": "Aris Dimarakis (left) will replace George Daskalakis (right) as CEO of Kaizen Gamng next year. (Image: Kaizen Gaming) The post Kaizen and Banijay Take Opposite Paths in Major CEO Shake-Ups appeared first on Casino.org.",
       "source": "Casino.org",
       "date": "2026-12-01T12:24:49+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/Screenshot-2026-12-01-131823-1.png"
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/Screenshot-2026-12-01-131823.png"
     },
     {
-      "title": "SBC Summit North America 2027 to unite US and Canadian gaming industries",
-      "link": "https://sbcnews.co.uk/events/sbcevents/2026/12/01/sbc-summit-north-america-8/",
-      "summary": "Drawing on SBC&#8217;s established presence across the US and Canada, SBC Summit North America will bring together 6,000+ gaming industry professionals at the Metro Toronto Convention Centre on June 15–17, 2027. SBC has…",
-      "source": "SBC News",
-      "date": "2026-12-01T12:16:45+00:00",
-      "image": ""
+      "title": "Episode 44: Card ripping into the future | Right to the Source",
+      "link": "https://igamingbusiness.com/gaming/episode-44-card-rips-future-straight-to-the-source/",
+      "summary": "Right to the Source returns with another frank, open discusison, this time about card rips. After some customary NFL chitchat, hosts Robin Harrison (WorldGaming&#8217;s director of content) and Ed Birkin (managing direct…",
+      "source": "iGaming Business",
+      "date": "2026-12-01T11:53:06+00:00",
+      "image": "https://igamingbusiness.com/img-srv/a-o_Aov5jZ8QrIt10GuCbzhw6t5EBqnKrVYZU7lfeOo/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-252251/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9yaWdodC10by10aGUtc291cmNlLWxvZ28uanBn.webp"
     },
     {
-      "title": "SBC Summit North America 2027 to unite US and Canadian gaming industries",
-      "link": "https://igamingexpert.com/news/sbc-summit-north-america-us-canada/",
-      "summary": "Drawing on SBC&#8217;s established presence across the US and Canada, SBC Summit North America will bring together 6,000+ gaming industry professionals at the Metro Toronto Convention Centre on June 15–17, 2027. SBC has…",
-      "source": "iGaming Expert",
-      "date": "2026-12-01T12:16:42+00:00",
-      "image": ""
+      "title": "iGB-Pentasia Salary Survey 2026 on pay transparency: Getting your house in order",
+      "link": "https://igamingbusiness.com/people/igb-pentasia-salary-survey-3/",
+      "summary": "How does the EU Pay Transparency Directive affect recruitment and retention? The Conexus Group's Sarah Kane explains the steps employers should take",
+      "source": "iGaming Business",
+      "date": "2026-12-01T11:48:46+00:00",
+      "image": "https://igamingbusiness.com/img-srv/E-D1aCjb5avDoZMZCbZr_LHPtHttJUrsmPcxwB7j4y0/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-869498/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS8xNDI4eDgwNC13ZWJzaXRlLWhlcm8taW1hZ2UtMS0xLnBuZw.webp"
     },
     {
-      "title": "The key LatAm lessons for Mexico’s gambling overhaul",
-      "link": "https://igamingexpert.com/regions/latin-america/mexico-gambling-reform-lessons/",
-      "summary": "As Mexico embarks on a widespread reform of its gambling framework, there are key lessons that can be observed from other Latin American developments, revealed Gerardo Ballesteros Félix Díaz, founding partner of LC Gamin…",
-      "source": "iGaming Expert",
-      "date": "2026-12-01T12:06:58+00:00",
-      "image": ""
+      "title": "Norway to assess impact of blocking unlicensed gambling websites",
+      "link": "https://igamingbusiness.com/legal-compliance/norway-assess-impact-blocking-unlicensed-gambling-websites/",
+      "summary": "The review will also assess whether there will be a need to change current regulations according to a Norwegian Lottery Authority department director.",
+      "source": "iGaming Business",
+      "date": "2026-12-01T10:57:38+00:00",
+      "image": "https://igamingbusiness.com/img-srv/m-hlO1tY-u-GVyOL-_cQYIgP34jit9O0i8HGzSFclnQ/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-119277/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMC8wOC9hZHVsdC1hcm1zLWNhc3VhbC1jYXVjYXNpYW4tY2xvc2V1cC1jb21tdW5pY2F0aW9uLTE0MzMwNTktcHhoZXJlLmNvbV8uanBn.webp"
     },
     {
-      "title": "As Dust from Gambling Ban in Brazil Settles, Country Continues to Block Websites",
-      "link": "https://www.gamblingnews.com/news/as-dust-from-gambling-ban-in-brazil-settles-country-continues-to-block-websites/",
-      "summary": "The spontaneous decision by Brazil’s president earlier this year to flip the switch on online gambling has been a godsend for the unregulated market, with more than 86,176 illegal betting sites, pages, profiles, groups a…",
-      "source": "Gambling News",
-      "date": "2026-12-01T12:03:11+00:00",
-      "image": "https://www.gamblingnews.com/wp-content/uploads/2024/09/brazil-sky-flag-news.jpg"
+      "title": "Former Yield Sec chief launches Gambling Intel to track online betting market",
+      "link": "https://igamingbusiness.com/igaming/former-yield-sec-chief-launches-gambling-intel-to-track-online-betting-market/",
+      "summary": "Ismail Vali’s new venture will provide market intelligence, policy advice and commercial analysis across regulated, unregulated and gambling-like online activities.",
+      "source": "iGaming Business",
+      "date": "2026-12-01T10:30:00+00:00",
+      "image": "https://igamingbusiness.com/img-srv/SGtdaQh0opJ-l046FvSQ_SDrWS3UW9rHIPa-_eZUSTE/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-5919999/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMy8wMy81Mzc0X0Nyb3BwZWQucG5n.webp"
     },
     {
-      "title": "Ireland’s regulator extends control of betting market",
-      "link": "https://sbcnews.co.uk/retail/2026/12/01/ireland-retail-betting-licences/",
-      "summary": "The Gambling Regulatory Authority of Ireland (GRAI) has taken charge of the country’s retail betting market. In line with a government timeline confirmed in February, the still-relatively-new regulator has taken on the a…",
-      "source": "SBC News",
-      "date": "2026-12-01T11:54:59+00:00",
-      "image": ""
-    },
-    {
-      "title": "Wazdan, Games Global and Big Time Gaming take three routes into the December lobby",
-      "link": "https://europeangaming.eu/portal/latest-news/2026/12/01/219084/christmas-slots-wazdan-games-global-big-time-gaming/",
-      "summary": "On the same day, one supplier sent a single festive slot, another a four-title roadmap from four studios, and a third a licensed board game brand. The post Wazdan, Games Global and Big Time Gaming take three routes into…",
-      "source": "European Gaming",
-      "date": "2026-12-01T11:42:52+00:00",
-      "image": "https://media.europeangaming.eu/uploads/2026/12/christmas-slots-december-lobby.webp"
-    },
-    {
-      "title": "Finland tasks key figure to lead gambling transition",
-      "link": "https://sbcnews.co.uk/europe/2026/12/01/finland-gambling-market/",
-      "summary": "Sari Laitakari has been named as one of the key regulatory figures that will lead Finland’s new licensed gambling regime in 2027. Holding a Master of Laws degree, Laitakari will leverage her credentials as she steps into…",
-      "source": "SBC News",
-      "date": "2026-12-01T10:30:36+00:00",
-      "image": ""
-    },
-    {
-      "title": "Gambling in Malta 2026: Licences, jobs and the iGaming industry in numbers",
-      "link": "https://europeangaming.eu/portal/gambling-in-malta/",
-      "summary": "Malta’s gaming sector accounted for 6.3% of the country’s economic output in 2025, while new tax and VAT rules introduced in October 2026 are changing how gaming businesses operate. The post Gambling in Malta 2026: Licen…",
-      "source": "European Gaming",
-      "date": "2026-12-01T10:01:53+00:00",
-      "image": "https://media.europeangaming.eu/uploads/2026/12/eg-gambling-in-malta-2026.webp"
-    },
-    {
-      "title": "GGBET UA: what happens when a global sports spectacle doesn’t go to plan?",
-      "link": "https://sbcnews.co.uk/sportsbook/2026/12/01/ggbet-ua-global-sports/",
-      "summary": "GGBET UA CEO, Sergii Mishchenko, and well-known sports commentator and MAINCAST co-founder, Vitalii Volochai, look at how and why the 2026 World Cup went awry, and what conclusions sports industry professionals can draw.…",
-      "source": "SBC News",
-      "date": "2026-12-01T10:00:00+00:00",
-      "image": ""
+      "title": "Bulgarian federations argue gambling ad ban could come at sport’s expense",
+      "link": "https://igamingbusiness.com/legal-compliance/bulgarian-federations-argue-gambling-ad-ban-come-sports-expense/",
+      "summary": "In an open letter, the group argued that Bulgarian sports should not be seen as a victim of measures aimed at limiting problems in another sector.",
+      "source": "iGaming Business",
+      "date": "2026-12-01T10:28:50+00:00",
+      "image": "https://igamingbusiness.com/img-srv/s6tNGxcPFWvcN8kVSzkS70SvXs__aROnLfIgArcHubs/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-879776/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNy9zZXJlbmF5LWJheWFyLWJrYjY4aHdpZW95LXVuc3BsYXNoLXNjYWxlZC5qcGc.webp"
     },
     {
       "title": "Strangest Prediction Markets in 2026 – Trading Odds on the Unknown",
@@ -386,14 +706,6 @@
       "image": ""
     },
     {
-      "title": "They Promised Winning Numbers: S. Korean Men Jailed for Defrauding 5,000 People Out of $3.8M",
-      "link": "https://www.gamblingnews.com/news/they-promised-winning-numbers-s-korean-men-jailed-for-defrauding-5000-people-out-of-3-8m/",
-      "summary": "Two men in South Korea have been slapped with lengthy prison sentences for running a lottery prediction scheme that defrauded more than 5,000 people of approximately $3.8 million. Victims Thought They Would Get Winning N…",
-      "source": "Gambling News",
-      "date": "2026-12-01T09:28:42+00:00",
-      "image": "https://www.gamblingnews.com/wp-content/uploads/2023/04/south-korea-official-flag-news.jpg"
-    },
-    {
       "title": "South African non-profit BIBSA launched",
       "link": "https://www.intergameonline.com/land-based-gaming/news/south-african-non-profit-bibsa-launched",
       "summary": "The oraganisation has been set up to help promote responisble practices in the country.",
@@ -408,6 +720,22 @@
       "source": "InterGame Online",
       "date": "2026-12-01T09:00:00+00:00",
       "image": ""
+    },
+    {
+      "title": "Banijay Gaming CEO Jouteau exits after just three months",
+      "link": "https://igamingbusiness.com/strategy/banijay-gaming-ceo-jouteau-exits-after-just-three-months/",
+      "summary": "Leadership change caps a year of big deals and squeezed profits for Banijay's gaming arm.",
+      "source": "iGaming Business",
+      "date": "2026-12-01T08:52:28+00:00",
+      "image": "https://igamingbusiness.com/img-srv/pS77sFyM-scKsidgdbL96X8iYp3wvqzljN0H8YeKEkE/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-229782/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS8yajhuM3JnLXNjYWxlZC5qcGc.webp"
+    },
+    {
+      "title": "Kaizen Gaming’s George Daskalakis to step down as Aris Dimarakis takes over",
+      "link": "https://igamingbusiness.com/people/kaizen-gaming-co-founder-george-daskalakis-to-step-down-as-ceo/",
+      "summary": "Dimarakis, a 21-year company veteran (pictured), will take over as chief executive on 1 February. Daskalakis is due to remain until 1 April to support the transition before becoming board chairman.",
+      "source": "iGaming Business",
+      "date": "2026-12-01T08:49:31+00:00",
+      "image": "https://igamingbusiness.com/img-srv/7x6fmV6EQB1pB5eXk9JAzDwyPG0Z794Zzncfy9it4b4/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-566501/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8xMi9BcmlzLURpbWFyYWtpcy1LYWl6ZW4tR2FtaW5nLURlcHV0eS1DRU8tQ09PLXNjYWxlZC5qcGc.webp"
     },
     {
       "title": "Norway’s gambling regulator to review DNS blocking strategy",
@@ -442,14 +770,6 @@
       "image": ""
     },
     {
-      "title": "MGA Games launches Boost & Win slot category and sets out 2027 releases",
-      "link": "https://europeangaming.eu/portal/press-release/2026/12/01/219039/mga-games-boost-and-win-2027-roadmap/",
-      "summary": "The Barcelona studio is pairing a fresh game format with more branded titles and an operator data tool, after what it calls the best results in its history. The post MGA Games launches Boost &#038; Win slot category and…",
-      "source": "European Gaming",
-      "date": "2026-12-01T07:43:02+00:00",
-      "image": "https://media.europeangaming.eu/uploads/2026/12/mga-games-day-2027-presenters.webp"
-    },
-    {
       "title": "Macau November GGR falls 11% to MOP18.77 billion, sixth straight monthly decline",
       "link": "https://agbrief.com/news/macau/01/12/2026/macau-november-ggr-falls-11-to-mop18-77-billion-sixth-straight-monthly-decline/",
       "summary": "Macau&#8217;s casinos took in a little over MOP18.77 billion (about US$2.33 billion) in gross gaming revenue in November, 11.0% less than in the same month of 2025, according&#8230; The post Macau November GGR falls 11%…",
@@ -474,12 +794,12 @@
       "image": "https://asgam.com/wp-content/uploads/2024/02/Resorts-World-Genting-300x300.jpg"
     },
     {
-      "title": "bet365 passes Bovada for second place in Blask’s projected revenue ranking",
-      "link": "https://europeangaming.eu/portal/latest-news/2026/12/01/219035/bet365-overtakes-bovada-blask-ceb-ranking/",
-      "summary": "The Stoke-on-Trent operator now trails only FanDuel in Blask's global table, as a spread of markets led by Brazil, the UK and Italy outweighs Bovada's reliance on US players. The post bet365 passes Bovada for second plac…",
-      "source": "European Gaming",
-      "date": "2026-12-01T07:02:51+00:00",
-      "image": "https://media.europeangaming.eu/uploads/2026/12/bet365-bovada-projected-revenue.webp"
+      "title": "Where does the UK gambling ad ban campaign go from here?",
+      "link": "https://igamingbusiness.com/marketing-affiliates/where-does-the-uk-gambling-ad-ban-campaign-go-from-here/",
+      "summary": "Ministers have rejected a blanket ban of gambling advertising but this is likely to be a classic case of winning a battle while the war continues - at least as far as the anti-gambling brigade is concerned, writes Scott…",
+      "source": "iGaming Business",
+      "date": "2026-12-01T06:40:45+00:00",
+      "image": "https://igamingbusiness.com/img-srv/FBbZ2-zheec4C48Gq3tkg4-bLT9hjv5AxZMK39WWHKM/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-334712/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOS91ay1wYXJsaWFtZW50LXdlc3RtaW5zdGVyLTEuanBn.webp"
     },
     {
       "title": "Macau gaming revenues continue recent slide as November GGR falls 11.0% to MOP$18.8 billion",
@@ -498,12 +818,12 @@
       "image": "https://www.casino.org/news/wp-content/uploads/2026/11/shutterstock_1995347714.jpg"
     },
     {
-      "title": "China to introduce new cross-border gambling regulations from 1 January, Macau and Hong Kong excluded",
-      "link": "https://asgam.com/2026/12/01/china-to-introduce-new-cross-border-gambling-regulations-from-1-january-macau-and-hong-kong-excluded/",
-      "summary": "China’s State Council has formally promulgated new regulations aimed at preventing and combating cross-border gambling, with the measures set to [&#8230;]",
-      "source": "Inside Asian Gaming",
-      "date": "2026-12-01T02:18:47+00:00",
-      "image": "https://asgam.com/wp-content/uploads/2022/03/china-top-attractions-forbidden-city-imperial-palace-beijing-300x300.jpg"
+      "title": "CFTC nominations advance to full Senate following committee approval",
+      "link": "https://igamingbusiness.com/prediction-markets/cftc-nominations-november-2026/",
+      "summary": "Both nominations are up against the clock with a new Congress looming in January.",
+      "source": "iGaming Business",
+      "date": "2026-12-01T01:23:38+00:00",
+      "image": "https://igamingbusiness.com/img-srv/8_MU8cbiOZc78DkVxFQD4Ve8j4TWYnDysHE-huV8d3k/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-60358/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMC8wOC90aHVtYnMtdXAtMjA1NjAyMl8xMjgwLmpwZw.webp"
     },
     {
       "title": "VEGAS BETTING REPORT: NFL Favorites Punish Sportsbooks Over Thanksgiving Weekend",
@@ -522,100 +842,12 @@
       "image": "https://agbrief.com/wp-content/uploads/2026/11/agbrief-manila-bay-sunset-skyline-okada-manila-singapore-holding-1024x682.jpg"
     },
     {
-      "title": "South Korea Lottery Prediction Gang Jailed Over $3.8M Scam of 5,000 Players",
-      "link": "https://www.casino.org/news/south-korea-lottery-prediction-gang-jailed-over-3-8m-scam-that-fooled-5000-players/",
-      "summary": "A South Korean court sentenced two men to lengthy prison terms for masterminding a $3.8 million lottery prediction scam that duped thousands of players into buying bogus winning-number forecasts. The gang would secretly…",
-      "source": "Casino.org",
-      "date": "2026-11-30T22:32:43+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2025/11/Korea-lotto.jpg"
-    },
-    {
-      "title": "Superna Kalle steps down as Aristocrat’s Chief Strategy Officer with immediate effect",
-      "link": "https://asgam.com/2026/12/01/superna-kalle-steps-down-as-aristocrats-chief-strategy-officer-with-immediate-effect/",
-      "summary": "Less than three weeks after long-time CEO and Managing Director Trevor Croker announced his impending retirement, Aristocrat Leisure Limited has [&#8230;]",
-      "source": "Inside Asian Gaming",
-      "date": "2026-11-30T22:03:57+00:00",
-      "image": "https://asgam.com/wp-content/uploads/2025/09/Aristocrat-300x300.jpg"
-    },
-    {
-      "title": "Wynn Al Marjan Island unveils its most exclusive waterfront Marina and Ocean Estates",
-      "link": "https://asgam.com/2026/12/01/wynn-al-marjan-island-unveils-its-most-exclusive-waterfront-marina-and-ocean-estates/",
-      "summary": "Wynn Al Marjan Island, the US$5.7 billion integrated resort being developed by Wynn Resorts in the United Arab Emirates, has [&#8230;]",
-      "source": "Inside Asian Gaming",
-      "date": "2026-11-30T21:38:36+00:00",
-      "image": "https://asgam.com/wp-content/uploads/2026/12/Marina-Estates1-300x300.jpeg"
-    },
-    {
-      "title": "VEGAS MUSIC NEWS: U2 Sets Non-Sphere Vegas Return as Unity Books Sphere Run, Dolly Parton Merch Tours",
-      "link": "https://www.casino.org/news/vegas-music-news-u2-returning-but-not-to-sphere-unity-is-returning-to-sphere-dolly-parton-merch-to-tour-caesars/",
-      "summary": "U2 will return to Las Vegas on Oct. 9, 2027, for a concert at Allegiant Stadium, one of 15 dates on its next North American stadium trek, “Carnaval De Luz presents: The Greatest Show on Earth World Tour 2027.” The show m…",
-      "source": "Casino.org",
-      "date": "2026-11-30T21:31:30+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/11/u2-live-nation.jpg"
-    },
-    {
-      "title": "Lotte Tour invests US$30 million in fund to develop K-beauty medical center, Jeju gun range for VIPs",
-      "link": "https://asgam.com/2026/12/01/lotte-tour-invests-us30-million-in-fund-to-develop-k-beauty-medical-center-jeju-gun-range-for-vips/",
-      "summary": "South Korea’s Lotte Tour Development Co said Monday it will invest KRW40 billion (US$30.2 million) into a private equity fund [&#8230;]",
-      "source": "Inside Asian Gaming",
-      "date": "2026-11-30T21:21:33+00:00",
-      "image": "https://asgam.com/wp-content/uploads/2024/04/5253-300x300.png"
-    },
-    {
-      "title": "RGB profit soars by 287% in 3Q26 on higher gaming product sales and lower costs",
-      "link": "https://asgam.com/2026/12/01/rgb-profit-soars-by-287-in-3q26-on-higher-gaming-product-sales-and-lower-costs/",
-      "summary": "Malaysian gaming product distributor RGB International Bhd has reported a 287% year-on-year increase in profit to MYR16.0 million (US$3.9 million) [&#8230;]",
-      "source": "Inside Asian Gaming",
-      "date": "2026-11-30T21:04:21+00:00",
-      "image": "https://asgam.com/wp-content/uploads/2025/11/IAG02024-300x300.jpg"
-    },
-    {
-      "title": "Launch of Bloomberry’s premium Solaire Online brand sees guest privileges integrated with land-based Manila resorts",
-      "link": "https://asgam.com/2026/12/01/launch-of-bloomberrys-premium-solaire-online-brand-sees-guest-privileges-integrated-with-land-based-manila-resorts/",
-      "summary": "Solaire Resort operator Bloomberry Resorts Corporation has officially unveiled its premium online gaming platform Solaire Online, designed as a “natural [&#8230;]",
-      "source": "Inside Asian Gaming",
-      "date": "2026-11-30T21:02:19+00:00",
-      "image": "https://asgam.com/wp-content/uploads/2026/05/solaireNEWcropped-copy-300x300.webp"
-    },
-    {
-      "title": "Alberta iGaming Revenue Surges 76% to Record CA$99M in October",
-      "link": "https://www.casino.org/news/canadian-gaming-alberta-octover-revenue-growth/",
-      "summary": "Alberta’s regulated iGaming market generated a record CA$99 million (US$69.4 million) in non-adjusted gross gaming revenue (NAGGR) in October, up 75.8% from September, according to the Alberta iGaming Corporation (AiGC).…",
-      "source": "Casino.org",
-      "date": "2026-11-30T20:51:09+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/02/NHL-action-net.jpg"
-    },
-    {
-      "title": "House Lawmakers Move to Ban Federal Officials From Prediction Markets",
-      "link": "https://www.casino.org/news/end-corruption-caucus-pushes-prediction-market-ban-federal-officials/",
-      "summary": "U.S. Reps. Jason Crow (D-Colo.) and Mike Levin (D-Calif.) are proposing legislation to ban elected officials and senior federal employees from trading on prediction markets. The move comes amid growing scrutiny over whet…",
-      "source": "Casino.org",
-      "date": "2026-11-30T19:34:53+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/11/HW3G96yW0AAwYHy.jpg"
-    },
-    {
       "title": "Google Gambling Whitelist Risks Giving Black Market an Advantage, Specialists Warn",
       "link": "https://www.gamblinginsider.com/news/208412/google-gambling-whitelist-black-market-affiliates",
       "summary": "The Gambling Commission confirms further discussions with Google, but marketing specialists warn that Europe&#8217;s proposed gambling advertising whitelist could leave other routes to illegal operators open. Europe&#821…",
       "source": "Gambling Insider",
       "date": "2026-11-30T19:06:05+00:00",
       "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/Google-Gambling-Whitelist-Risks-Giving-Black-Market-an-Advantage-Specialists-Warn.png"
-    },
-    {
-      "title": "CME NBA Futures Coming to Market on Dec. 15",
-      "link": "https://www.casino.org/news/cme-nba-futures-coming-to-market-on-december-15/",
-      "summary": "Bettors and futures traders will have a new way to profit on the NBA when CME Group launches futures contracts based on team performance on Tuesday, Dec. 15. The owner of the Chicago Mercantile Exchange said the debut of…",
-      "source": "Casino.org",
-      "date": "2026-11-30T18:41:40+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/06/Victor-Wembanyama-San-Antonio-Spurs.jpg"
-    },
-    {
-      "title": "Seminole Hard Rock Tampa Expands Live Comedy With Laugh Factory",
-      "link": "https://www.casino.org/news/seminole-hard-rock-tampa-comedy-with-laugh-factory/",
-      "summary": "Seminole Hard Rock Hotel &#38; Casino Tampa is adding a new entertainment draw with a recurring stand-up comedy showcase. Seminole Hard Rock Hotel &#38; Casino Tampa has announced a partnership with Laugh Factory, the ic…",
-      "source": "Casino.org",
-      "date": "2026-11-30T17:22:42+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/11/shutterstock_2140447961.jpg"
     },
     {
       "title": "PointsBet Canada appoints Brett Jackman as general manager",
@@ -634,30 +866,6 @@
       "image": "https://igamingbusiness.com/img-srv/_ff8ByQUPNtqAfe4UKcXkYxa_ex7AhlA5ZIC8zoAoDQ/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-3498159/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOS9sb3R0b21hdGljYS5wbmc.webp"
     },
     {
-      "title": "LOST VEGAS: The Ice House That Kept Early Las Vegas Alive",
-      "link": "https://www.casino.org/news/lost-vegas-the-ice-house-that-once-kept-las-vegas-from-dying/",
-      "summary": "A fire on July 11, 1907, threatened to bring the fledgling Las Vegas to its knees. The blaze tore through the ice manufacturing plant opened by Armour Car Lines two years earlier. The loss of the town’s only ice factory…",
-      "source": "Casino.org",
-      "date": "2026-11-30T16:17:00+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/11/ice1.jpg"
-    },
-    {
-      "title": "Al Sharpton Backed Times Square Casino After $75K Payment",
-      "link": "https://www.casino.org/news/al-sharpton-backed-times-square-casino-after-75k-payment/",
-      "summary": "The Rev. Al Sharpton was among the most vocal supporters of a Times Square casino during the 2025 bidding process. Public filings reveal that the civil rights leader endorsed the $5.4 billion proposal from Caesars Entert…",
-      "source": "Casino.org",
-      "date": "2026-11-30T15:40:35+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/11/shutterstock_2108200751.jpg"
-    },
-    {
-      "title": "¿Cuánto dinero podrían perder los clubes argentinos por la prohibición de los patrocinios de apuestas?",
-      "link": "https://sbcnoticias.com/apuestas-dinero-perdido-clues-argentina/",
-      "summary": "El Senado de Argentina convirtió en ley el proyecto de Prevención de la Ludopatía y Regulación de los Juegos de Azar y Apuestas en Línea el pasado jueves 26 de [&#8230;]",
-      "source": "SBC Noticias",
-      "date": "2026-11-30T15:39:30+00:00",
-      "image": ""
-    },
-    {
       "title": "Alberta iGaming Revenue Surges 76% in October as Online Casinos Drive Growth",
       "link": "https://www.gamblinginsider.com/news/208344/alberta-igaming-revenue-october-2026-online-casino-growth",
       "summary": "Revenue growth outpaced increases in operator and active player accounts in October, as the province moves to strengthen protections for younger gamblers. Alberta’s regulated iGaming market generated CA$99 million ($69.5…",
@@ -666,60 +874,12 @@
       "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/alberta-igaming-revenue-october-2026-calgary-.jpg"
     },
     {
-      "title": "CIRSA shareholders approve Lottomatica merger and €1.56 per share dividend",
-      "link": "https://europeangaming.eu/portal/latest-news/2026/11/30/219022/cirsa-shareholders-approve-lottomatica-merger/",
-      "summary": "With both companies' investors now on board, the Spanish and Italian merger turns to competition authorities and stock exchange listings. The post CIRSA shareholders approve Lottomatica merger and €1.56 per share dividen…",
-      "source": "European Gaming",
-      "date": "2026-11-30T15:28:11+00:00",
-      "image": "https://media.europeangaming.eu/uploads/2026/11/cirsa-lottomatica-handshake.webp"
-    },
-    {
-      "title": "$1M Massachusetts Lottery Winner’s Deportation Halted as Lawyer Claims ICE Broke His Collarbone",
-      "link": "https://www.casino.org/news/1m-massachusetts-lottery-winners-deportation-paused-as-lawyer-claims-ice-broke-his-collarbone/",
-      "summary": "A federal judge has temporarily blocked the deportation of a Massachusetts lottery winner who was arrested by U.S. Immigration and Customs Enforcement (ICE) agents just days after claiming a $1 million scratch-off prize.…",
-      "source": "Casino.org",
-      "date": "2026-11-30T14:38:17+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/11/Lottery-winnner.jpg"
-    },
-    {
-      "title": "Hub88 adds Juice Play’s former Stake exclusives to its aggregation platform",
-      "link": "https://europeangaming.eu/portal/press-release/2026/11/30/219016/hub88-juice-play-aggregation-deal/",
-      "summary": "Games that were built for a single operator can now be offered by casinos connected to Hub88's network. The post Hub88 adds Juice Play&#8217;s former Stake exclusives to its aggregation platform appeared first on Europea…",
-      "source": "European Gaming",
-      "date": "2026-11-30T14:15:06+00:00",
-      "image": "https://media.europeangaming.eu/uploads/2026/11/hub88-juice-partnership-full.webp"
-    },
-    {
-      "title": "EU Gambling Tax Proposal Dropped From Latest Budget Plan",
-      "link": "https://www.casino.org/news/eu-gambling-tax-proposal-dropped-from-latest-budget-plan/",
-      "summary": "European Council President António Costa's new budget proposal does not include an EU-wide gambling tax. (Image: Dursun Aydemir/Anadolu via Getty Images) The post EU Gambling Tax Proposal Dropped From Latest Budget Plan…",
-      "source": "Casino.org",
-      "date": "2026-11-30T14:07:57+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/11/GettyImages-2306499230-1.jpg"
-    },
-    {
-      "title": "Portugal’s Left Bloc files bill for a €500 cross-operator deposit cap",
-      "link": "https://europeangaming.eu/portal/latest-news/2026/11/30/219009/portugal-left-bloc-deposit-cap-bill/",
-      "summary": "An opposition bill would replace Portugal’s voluntary, site-by-site limits with one regulator-run ceiling and end bonuses and spend-linked affiliate pay. The post Portugal’s Left Bloc files bill for a €500 cross-operator…",
-      "source": "European Gaming",
-      "date": "2026-11-30T13:51:49+00:00",
-      "image": "https://media.europeangaming.eu/uploads/2026/11/portugal-parliament-lisbon-deposit-bill.webp"
-    },
-    {
-      "title": "Betr names Tony Romo as Chief Predictions Officer",
+      "title": "Betr names Tony Romo as chief predictions officer",
       "link": "https://igamingbusiness.com/sports-betting/betr-names-tony-romo-as-chief-predictions-officer/",
-      "summary": "Reputed for predicting certain NFL plays before they materialised, Romo has latched on with Betr as chief predictions officer",
+      "summary": "Reputed for predicting certain NFL plays before they materialise, Romo has latched on with Betr as chief predictions officer.",
       "source": "iGaming Business",
       "date": "2026-11-30T13:25:26+00:00",
       "image": "https://igamingbusiness.com/img-srv/DEkH4DUDRLE-xcmShxx5yC5KgFZ6bJc28BgXg9T-lR0/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-442542/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9zY3JlZW5zaG90LXJvbW8tYmV0ci5wbmc.webp"
-    },
-    {
-      "title": "VEGAS MYTHS BUSTED: Did Benny Binion Really Lay the First Casino Carpet?",
-      "link": "https://www.casino.org/news/vegas-myths-busted-the-first-carpeted-casino-in-las-vegas/",
-      "summary": "Casino pioneer Benny Binion is widely credited with introducing the first carpeted casino in Las Vegas. As recently as Aug. 14, 2025, this FOX5/Vegas story described Binion&#8217;s Horseshoe as &#8220;the first casino to…",
-      "source": "Casino.org",
-      "date": "2026-11-30T13:21:00+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/11/apache-casino-carpeted-floor-1932.jpg"
     },
     {
       "title": "New South Africa betting trade body targets illegal gambling",
@@ -762,52 +922,12 @@
       "image": "https://igamingbusiness.com/img-srv/2CCnt8FtGYHcpstVEnqRk3DI479TaHgOxnUa3LJ107I/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-175774/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9pbWFnZS00NTB4NDUwLTEucG5n.webp"
     },
     {
-      "title": "Inside the revamped Casino Filipino Angeles",
-      "link": "https://asgam.com/2026/11/30/inside-the-revamped-casino-filipino-angeles/",
-      "summary": "Inside Asian Gaming recently toured the impressively revamped Casino Filipino Angeles – one of PAGCOR’s most successful self-operated casinos – [&#8230;]",
-      "source": "Inside Asian Gaming",
-      "date": "2026-11-30T10:39:26+00:00",
-      "image": "https://asgam.com/wp-content/uploads/2026/11/Casino-Filipino-Angeles-300x300.jpg"
-    },
-    {
-      "title": "ONJN agrees five-year partnership to tackle gambling addiction",
-      "link": "https://igamingbusiness.com/sustainable-gambling/onjn-agrees-five-year-partnership-to-tackle-gambling-addiction/",
-      "summary": "The partnership comes weeks after the Romanian regulator suspends its gambling addiction prevention programme.",
-      "source": "iGaming Business",
-      "date": "2026-11-30T10:20:55+00:00",
-      "image": "https://igamingbusiness.com/img-srv/C0nX_s4YsTlqtNo1d6DrfsihrhQtQ-bEoWNXSuMUDsU/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-146045/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMC8wOC9Sb21hbmlhLUZsYWdfMS5qcGc.webp"
-    },
-    {
-      "title": "Italy’s coalition targets gambling ad ban and online tax as budget votes near",
-      "link": "https://igamingbusiness.com/finance/italys-coalition-targets-gambling-ad-ban-and-online-tax-as-budget-votes-near/",
-      "summary": "Amendments from Forza Italia and Lega that would ease the Dignity Decree's advertising ban and set a 30% tax on some online games are among those selected for committee votes.",
-      "source": "iGaming Business",
-      "date": "2026-11-30T09:47:24+00:00",
-      "image": "https://igamingbusiness.com/img-srv/27Hmj4R-RyjNrTsQ5sewaptvmOGeHlHL7eSkFe2FLk0/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-203550/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMi8wMi9pdGFseS1nYzMyYjM4MDMyXzEyODAuanBn.webp"
-    },
-    {
-      "title": "iGB-Pentasia Salary Survey 2026: AI, tax and regulatory shocks shape sector pay",
-      "link": "https://igamingbusiness.com/people/igb-pentasia-salary-survey-1/",
-      "summary": "Pentasia managing director Alastair Cleland previews the key findings from the 2026 edition of the iGB-Pentasia Salary Survey",
-      "source": "iGaming Business",
-      "date": "2026-11-30T09:27:18+00:00",
-      "image": "https://igamingbusiness.com/img-srv/HPCyNOjjep5wvzHY2TqhfsRNuogQ68L-8JltHKtvBWM/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-960674/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS8xNDI4eDgwNC13ZWJzaXRlLWhlcm8taW1hZ2UtMi0xLnBuZw.webp"
-    },
-    {
       "title": "Hub88 strikes Juice Play integration deal",
       "link": "https://www.intergameonline.com/igaming/news/hub88-strikes-juice-play-integration-deal",
       "summary": "The partnership will see the platform onboard Juice Play&#039;s innovation engine.",
       "source": "InterGame Online",
       "date": "2026-11-30T09:07:00+00:00",
       "image": ""
-    },
-    {
-      "title": "Ainsworth CFO Lynn Mah to leave after 19 years",
-      "link": "https://igamingbusiness.com/people/ainsworth-cfo-lynn-mah-to-leave-after-19-years/",
-      "summary": "Mah joined the company in 2007, having held multiple roles before her ascension to CFO.",
-      "source": "iGaming Business",
-      "date": "2026-11-30T08:59:45+00:00",
-      "image": "https://igamingbusiness.com/img-srv/FCi68RMPY7l9plINuhnxOag1QNDqrFARWxKW7pTAw2I/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-119027/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMC8wOC9BaW5zd29ydGgtMS5qcGc.webp"
     },
     {
       "title": "InPlaySoft appoints Kollind as commercial director",
@@ -824,14 +944,6 @@
       "source": "InterGame Online",
       "date": "2026-11-30T08:39:00+00:00",
       "image": ""
-    },
-    {
-      "title": "‘The best way to fight a juggernaut is with an even bigger juggernaut’: VNLOK’s chairman on taking Meta from Amsterdam to Brussels",
-      "link": "https://igamingbusiness.com/casino-games/the-best-way-to-fight-a-juggernaut-is-with-an-even-bigger-juggernaut-vnloks-chairman-on-taking-meta-from-amsterdam-to-brussels/",
-      "summary": "Two months after Dutch licensed operators summoned Meta to court, the company has still not responded. VNLOK's Björn Fuchs tells iGB why the Dutch case is only the first front in what he calls a European fight.",
-      "source": "iGaming Business",
-      "date": "2026-11-30T07:59:37+00:00",
-      "image": "https://igamingbusiness.com/img-srv/1bNOe--BGVd0y5C1yhMPRucQJAt7Ifh6yahbT5J4pgM/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-1843447/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9zZXJpb3VzLW1pZC1zcGVlY2gtcG9ydHJhaXQtb24td2hpdGUucG5n.webp"
     },
     {
       "title": "Gaming’s share of Macau economy rises to 44.6% in 2025, third straight annual gain",
@@ -890,14 +1002,6 @@
       "image": "https://agbrief.com/wp-content/uploads/2026/11/agbrief-cotai-macau-art-deco-resort-facade-melco-sp-1024x576.jpg"
     },
     {
-      "title": "Chumba Casino Billionaire Laurence Escalante Pleads Guilty to Stealing Ex-Girlfriend’s Jewelry",
-      "link": "https://www.casino.org/news/chumba-casino-billionaire-laurence-escalante-pleads-guilty-to-stealing-ex-girlfriends-jewelry/",
-      "summary": "Billionaire Chumba Casino founder Laurence Escalante pleaded guilty to stealing hundreds of thousands of dollars’ worth of luxury goods from his former girlfriend and damaging her designer handbag during a confrontation…",
-      "source": "Casino.org",
-      "date": "2026-11-28T20:08:11+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/07/escalantew.jpg"
-    },
-    {
       "title": "Gambling’s Shared Suppliers Could Freeze Withdrawals Across Rival Sites, Expert Warns",
       "link": "https://www.gamblinginsider.com/news/208118/gambling-cybersecurity-shared-technology-suppliers",
       "summary": "Following the Optimizely security breach affecting several gambling brands, NCC Group warns of market-wide disruption as questions emerge over regulatory oversight of shared suppliers. Gambling companies spend millions o…",
@@ -922,92 +1026,12 @@
       "image": "https://agbrief.com/wp-content/uploads/2026/11/agbrief-genting-highlands-mountains-genting-malaysia-3q-results-1024x683.jpg"
     },
     {
-      "title": "DigiPlus to pursue legal action to recover Brazil licence fees, keeps Philippines as core market",
-      "link": "https://agbrief.com/news/philippines/28/11/2026/digiplus-to-pursue-legal-action-to-recover-brazil-licence-fees-keeps-philippines-as-core-market/",
-      "summary": "DigiPlus Interactive Corp, the Philippine online gaming group, plans to keep pursuing legal action to recover the money it invested in Brazil, most of which went on licence&#8230; The post DigiPlus to pursue legal action…",
-      "source": "Asia Gaming Brief",
-      "date": "2026-11-28T00:50:00+00:00",
-      "image": "https://agbrief.com/wp-content/uploads/2026/11/agbrief-bonifacio-global-city-manila-digiplus-brazil-1024x683.jpg"
-    },
-    {
-      "title": "Westside Resort to open mass gaming areas in Manila on 6 December as investment rises to US$1.7 billion",
-      "link": "https://agbrief.com/news/philippines/28/11/2026/westside-resort-to-open-mass-gaming-areas-in-manila-on-6-december-as-investment-rises-to-us1-7-billion/",
-      "summary": "Westside Resort, the newest casino complex in Manila&#8217;s Entertainment City, will begin gaming operations on 6 December with its mass-market floors and a first group of restaurants, and&#8230; The post Westside Resor…",
-      "source": "Asia Gaming Brief",
-      "date": "2026-11-27T20:35:12+00:00",
-      "image": "https://agbrief.com/wp-content/uploads/2026/11/agbrief-pasay-waterfront-manila-westside-resort-opening-1024x682.jpg"
-    },
-    {
-      "title": "Argentina votes unanimously for online gambling ad ban",
-      "link": "https://igamingbusiness.com/marketing-affiliates/argentina-votes-unanimously-for-online-gambling-ad-ban/",
-      "summary": "Online betting operators in Argentina face a sweeping new advertising ban after senators unanimously approved landmark legislation.",
-      "source": "iGaming Business",
-      "date": "2026-11-27T15:42:58+00:00",
-      "image": "https://igamingbusiness.com/img-srv/IHppgExQtjHNz3lB8qwBNCwhC446_PuJRhDNPDX8J4s/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-62354/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMC8wOC9BcmdlbnRpbmEuanBn.webp"
-    },
-    {
-      "title": "Estonia halts gambling tax cuts as Finland prepares to bring €150 million GGR onshore",
-      "link": "https://igamingbusiness.com/finance/estonia-halts-gambling-tax-cuts-as-finland-prepares-bring-150-million-ggr-onshore/",
-      "summary": "A bill would keep the tax on remote gambling and several other forms of betting at 5.5% from July 2027, instead of allowing scheduled reductions to continue.",
-      "source": "iGaming Business",
-      "date": "2026-11-27T14:41:23+00:00",
-      "image": "https://igamingbusiness.com/img-srv/eLHewb-AkACufWIxISHn8UE-bFJyISloGTkMvjcOFmA/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-519964/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8xMC9pbHlhLW9yZWhvdi0yT1NFV2tRSGlHSS11bnNwbGFzaC5qcGc.webp"
-    },
-    {
-      "title": "Latvian court upholds Riga restrictions on gambling venues",
-      "link": "https://igamingbusiness.com/legal-compliance/latvian-court-upholds-riga-restrictions-on-gambling-venues/",
-      "summary": "A case was put to the court in August 2025 by four operators who challenged the existing restrictions on gambling venue locations.",
-      "source": "iGaming Business",
-      "date": "2026-11-27T13:52:59+00:00",
-      "image": "https://igamingbusiness.com/img-srv/Pwi0htSS_xAd95p_8Xn_GBDRaHQe0QfjnThIy14aWyU/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-240770/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMC8wOC9yaWdhLTI5MzUwMzlfMTI4MF8yLmpwZw.webp"
-    },
-    {
-      "title": "How iGaming operators can move AI from pilot to practice",
-      "link": "https://igamingbusiness.com/tech-innovation/pilot-to-practice/",
-      "summary": "Software Mind’s Mouhcine Jalili explains how iGaming enterprises can adapt reusable AI frameworks to their own systems and why operators are appointing leaders to coordinate AI projects across the business.",
-      "source": "iGaming Business",
-      "date": "2026-11-27T12:46:01+00:00",
-      "image": "https://igamingbusiness.com/img-srv/JDN1bO18TLiWstZTyDdNEU9_PulawvorgRldORxzbL8/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-521615/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9tb3VoY2luZS10b3AucG5n.webp"
-    },
-    {
-      "title": "How AI is rewriting iGaming: “It is becoming part of the job description”",
-      "link": "https://igamingbusiness.com/tech-innovation/how-ai-is-rewriting-igaming-it-is-becoming-part-of-the-job-description/",
-      "summary": "Across the iGaming industry, AI is writing code, creating campaigns and communicating with customers. As job roles are being rewritten overnight, what does the transformation mean for the future workforce – and what skil…",
-      "source": "iGaming Business",
-      "date": "2026-11-27T11:35:49+00:00",
-      "image": "https://igamingbusiness.com/img-srv/92aNoSD-r0qS9Xlqth_Kx662GcbF15Bf0GEtiWw6V48/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-424508/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOS8zYXA0cjduLXNjYWxlZC5qcGc.webp"
-    },
-    {
-      "title": "Entain agrees preliminary AU$185 million settlement to resolve Australia AML case",
-      "link": "https://igamingbusiness.com/legal-compliance/entain-agrees-settlement-australia-aml-case/",
-      "summary": "Barclays and Goodbody analysts expect the agreement to improve investor sentiment by removing a longstanding overhang on Entain shares.",
-      "source": "iGaming Business",
-      "date": "2026-11-27T11:09:53+00:00",
-      "image": "https://igamingbusiness.com/img-srv/SR2OUl9dssot6PPCOJB4RrYuRoKz2Bi_OFLXHoMXj2Y/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-166121/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNS9jbGF1ZGV0dGUtd2lja3MtYWZzLWY4cHJpZWUtdW5zcGxhc2gtc2NhbGVkLmpwZw.webp"
-    },
-    {
-      "title": "ICE WorldGaming Council names first 100 members ahead of Barcelona launch",
-      "link": "https://igamingbusiness.com/gaming/ice-worldgaming-council-names-first-100-members-ahead-of-barcelona-launch/",
-      "summary": "The invitation-only forum will bring together executives, regulators and industry associations for its inaugural meeting at January’s ICE event.",
-      "source": "iGaming Business",
-      "date": "2026-11-27T10:48:40+00:00",
-      "image": "https://igamingbusiness.com/img-srv/yJvwHEuM2kIn3FuhhdkFZX7rSV64rXS0PclxBdhCYAA/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-266574/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9zdHVhcnQtaHVudGVyLTEyMTk2LmpwZw.webp"
-    },
-    {
       "title": "The Gambling Wire: Robinhood Loses Arbitration Bid as Kalshi Expands Into Business Hedging",
       "link": "https://www.gamblinginsider.com/news/207958/robinhood-arbitration-ruling-kalshi-business-hedging",
       "summary": "A federal judge relied on the Ninth Circuit’s ruling against Kalshi to reject Robinhood’s attempt to move consumer lawsuits into arbitration. The legal fallout from the Ninth Circuit’s ruling against prediction market op…",
       "source": "Gambling Insider",
       "date": "2026-11-27T10:37:51+00:00",
       "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/robinhood.jpg"
-    },
-    {
-      "title": "Armed Pokémon card robberies in Denmark sharpen spotlight on a market edging into gambling",
-      "link": "https://igamingbusiness.com/illegal-money-exchanges/armed-pokemon-card-robberies-in-denmark-sharpen-the-spotlight-on-a-market-edging-into-gambling/",
-      "summary": "Three people are in custody after an armed raid on a Copenhagen card shop, as Danish police warn that Pokémon cards are being used to launder money.",
-      "source": "iGaming Business",
-      "date": "2026-11-27T09:48:06+00:00",
-      "image": "https://igamingbusiness.com/img-srv/OkkH-kAN7LXTB_pgNGQkOk0E4Qu2pG-CijtHIt6DNBE/resizing_type:auto/width:0/height:0/gravity:sm/enlarge:1/ext:webp/strip_metadata:1/quality:90/cachebuster:filesize-346835/bG9jYWw6Ly8vaWdhbWluZ2J1c2luZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS8yZTk4dzU3LXNjYWxlZC5qcGc.webp"
     },
     {
       "title": "Veikkaus names Viabet managing director",
@@ -1050,14 +1074,6 @@
       "image": ""
     },
     {
-      "title": "Sweepstakes Casino Monthly Update November 2026: Oklahoma Exits Continue as Alternative Products Emerge",
-      "link": "https://www.gamblinginsider.com/news/207914/sweepstakes-casino-monthly-update-november-2026-oklahoma-exits",
-      "summary": "Sweepstakes casinos continued exiting Oklahoma after the state’s ban, while major operators expand into digital card rips, horse racing wagering, and prediction markets. November continued October’s trend of sweepstakes…",
-      "source": "Gambling Insider",
-      "date": "2026-11-26T15:56:27+00:00",
-      "image": "https://www.gamblinginsider.com/wp-content/uploads/2026/11/sweepstakes-casino-monthly-update-november-2026-.jpg"
-    },
-    {
       "title": "Cubeia and QTech celebrate Marbella golf event",
       "link": "https://www.intergameonline.com/igaming/news/cubeia-and-qtech-celebrate-marbella-golf-event",
       "summary": "The three-day executive event is set to become a regular fixture.",
@@ -1071,22 +1087,6 @@
       "summary": "Participating members include representatives from Betsson AB, Entain, Casinos Austria and Holland Casino.",
       "source": "InterGame Online",
       "date": "2026-11-26T15:13:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "AI tools rarely link to game providers: study",
-      "link": "https://www.intergameonline.com/igaming/news/ai-tools-rarely-link-to-game-providers-study",
-      "summary": "A new study dives into the statistics of being linked by AI tools.",
-      "source": "InterGame Online",
-      "date": "2026-11-26T09:49:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "MGA publishes notice on operator impersonators",
-      "link": "https://www.intergameonline.com/igaming/news/mga-publishes-notice-on-operator-impersonators",
-      "summary": "The Authority is pushing back on &quot;a pattern of websites&quot; falsely claiming to be licensed.",
-      "source": "InterGame Online",
-      "date": "2026-11-26T09:22:00+00:00",
       "image": ""
     },
     {
