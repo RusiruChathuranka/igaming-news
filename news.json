@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-05T19:04:22.580046+00:00",
+  "updated": "2026-12-06T01:28:36.759127+00:00",
   "items": [
+    {
+      "title": "UPDATE: Sahara Las Vegas Joins Golden Nugget in Warning Guests of Phishing Attempts After Cendyn Data Breach",
+      "link": "https://www.casino.org/news/las-vegas-golden-nugget-warns-guests-of-phishing-attempts-after-3rd-party-data-breach/",
+      "summary": "UPDATE: The Sahara has joined Golden Nugget in warning its guests that Cendyn, the booking service provider it shares with the downtown property, was breached and its guest records were affected. &#8220;Cendyn notified u…",
+      "source": "Casino.org",
+      "date": "2026-12-05T14:06:00+00:00",
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/shutterstock_2371892367-1.jpg"
+    },
     {
       "title": "Fanatics Markets’ FanCash Bonuses Ran for Weeks Before They Were Filed With the CFTC",
       "link": "https://www.gamblinginsider.com/news/216937/fanatics-markets-fancash-bonuses-cftc-filing-og-com",
@@ -130,14 +138,6 @@
       "image": "https://www.casino.org/news/wp-content/uploads/2026/12/gofundme.jpg"
     },
     {
-      "title": "Las Vegas Golden Nugget Warns Guests of Phishing Attempts After 3rd-Party Data Breach",
-      "link": "https://www.casino.org/news/las-vegas-golden-nugget-warns-guests-of-phishing-attempts-after-3rd-party-data-breach/",
-      "summary": "A data breach involving a hospitality technology provider used by Golden Nugget may have exposed hotel reservation information, prompting the downtown Las Vegas casino to warn guests about an increase in sophisticated ph…",
-      "source": "Casino.org",
-      "date": "2026-12-04T21:06:38+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/shutterstock_2371892367-1.jpg"
-    },
-    {
       "title": "UK Woman Finally Collects $16M Lottery Jackpot Six Months After Clerk Trashed Winning Ticket",
       "link": "https://www.casino.org/news/uk-woman-finally-collects-16m-lottery-jackpot-six-months-after-clerk-trashed-winning-ticket/",
       "summary": "A lottery winner in Wales who spent six months wondering whether she would ever see a penny of her £12 million (US$16 million) jackpot is finally celebrating. Kath Main, 46, was presented with a check by UK National Lott…",
@@ -154,9 +154,9 @@
       "image": "https://www.casino.org/news/wp-content/uploads/2026/06/GettyImages-1517816416.jpg"
     },
     {
-      "title": "Game On: CFTC Finalizes Rule Allowing Case-by-Case Sports Contracts",
+      "title": "Game On: CFTC Finalizes Rule Allowing Case-by-Case Sports Event Contracts",
       "link": "https://www.casino.org/news/cftc-finalizes-rule-allowing-case-by-case-sports-contracts/",
-      "summary": "The Commodity Futures Trading Commission (CFTC) has finalized an amendment to Regulation 40.11 governing event contracts tied to activities historically restricted under the Commodity Exchange Act (CEA). On Friday (Dec.…",
+      "summary": "The Commodity Futures Trading Commission (CFTC) finalized an amendment to Regulation 40.11 governing event contracts tied to activities historically restricted under the Commodity Exchange Act (CEA). On Friday (Dec. 4),…",
       "source": "Casino.org",
       "date": "2026-12-04T19:04:26+00:00",
       "image": "https://www.casino.org/news/wp-content/uploads/2026/12/GettyImages-2291186101.jpg"
@@ -375,7 +375,7 @@
       "summary": "Around 150 jobs at Betfred's HQ could be impacted ahead of a raise in Machine Gaming Duty next year. (Image: Visit Birmingham) The post Betfred to Cut Up to 150 Head Office Jobs Ahead of UK Tax Hikes appeared first on Ca…",
       "source": "Casino.org",
       "date": "2026-12-04T13:35:35+00:00",
-      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/Betfred-858x503-1.jpg"
+      "image": "https://www.casino.org/news/wp-content/uploads/2026/12/Betfred-858x503-2.jpg"
     },
     {
       "title": "Las apuestas en la MLS crecieron hasta un 76 por ciento en Norteamérica tras el Mundial",
